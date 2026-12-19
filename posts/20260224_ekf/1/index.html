@@ -14,7 +14,7 @@ December 19, 2026
 <a href=https://yuhi-sa.github.io/posts/20210125_ut/1/>シグマ点（Unscented変換）</a>
 による非線形変換の直接近似</li><li><strong><a href=https://yuhi-sa.github.io/posts/20260215_ckf/1/>CKF</a>
 </strong>: 球面キュバチャ則に基づくシグマ点の選択</li><li><strong><a href=https://yuhi-sa.github.io/posts/20260223_particle_filter/1/>粒子フィルタ</a>
-</strong>: モンテカルロサンプリングによる任意分布の近似</li></ul><h2 id=ekf-demo>EKFの追跡デモでQとRの決め方を試す</h2><p>センサーは原点からの距離と方位角を測ります。対象はカーブを描いて進みますが、フィルタは次の1秒も等速直線運動を続けると予測します。<strong>予測した位置と観測が食い違ったとき、どちらをどれだけ重視するか</strong>を変えてみましょう。</p><link rel=stylesheet href=/article-demo.min.a65af6acd2fd96663330ce7f25ac2a29d6a25ad501ebe041427a06da4e5445d6.css><fieldset class="article-demo ekf-demo" hidden><legend>EKFで位置を推定する</legend><div class=article-demo__row><label>プロセス雑音 Q
+</strong>: モンテカルロサンプリングによる任意分布の近似</li></ul><h2 id=ekf-demo>EKFの追跡デモでQとRの決め方を試す</h2><p>センサーは原点からの距離と方位角を測ります。対象はカーブを描いて進みますが、フィルタは次の1秒も等速直線運動を続けると予測します。<strong>予測した位置と観測が食い違ったとき、どちらをどれだけ重視するか</strong>を変えてみましょう。</p><link rel=stylesheet href=/article-demo.min.e3bb5194eda80f0b39e4654a3fa14cd81b45257fe8a7adf5a90289c60e716f8a.css><fieldset class="article-demo ekf-demo" hidden><legend>EKFで位置を推定する</legend><div class=article-demo__row><label>プロセス雑音 Q
 <select name=q><option value=0.1>× 0.1</option><option value=1 selected>× 1</option><option value=10>× 10</option></select>
 </label><label>観測雑音 R
 <select name=r><option value=0.1>× 0.1</option><option value=0.5>× 0.5</option><option value=1 selected>× 1</option><option value=2>× 2</option><option value=10>× 10</option></select></label></div><canvas role=img aria-label="横軸が位置 x、縦軸が位置 y の平面上で、真の軌跡と推定軌跡を比較します。"></canvas><div class=article-demo__key><span class=article-demo__blue>━ 真の軌跡</span>
