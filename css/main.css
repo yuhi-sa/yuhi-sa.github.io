@@ -32,6 +32,52 @@ body {
  * ARTICLE COMPONENTS
  * ============================================ */
 
+.article-toc {
+  margin-bottom: var(--space-6);
+  padding: 0 var(--space-4);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-md);
+  background: var(--bg-secondary);
+}
+
+.article-toc summary {
+  padding: var(--space-3) 0;
+  cursor: pointer;
+  font-weight: var(--font-semibold);
+}
+
+.article-toc ul {
+  padding-left: 1.25rem;
+  margin: 0;
+}
+
+.article-toc nav {
+  padding-bottom: var(--space-3);
+}
+
+.article-toc a {
+  display: inline-block;
+  padding: 0.3rem 0;
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+  text-underline-offset: 0.2em;
+}
+
+.article-toc a:hover,
+.article-toc a:focus-visible {
+  color: var(--accent-hover);
+}
+
+.article-content :is(h2, h3) {
+  scroll-margin-top: var(--space-4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 .article-header {
   margin-bottom: var(--space-8);
   text-align: center;
