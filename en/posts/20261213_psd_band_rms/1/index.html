@@ -14,7 +14,7 @@ December 13, 2026
 <a href=https://yuhi-sa.github.io/en/posts/20261011_welch_parameters/1/>Welch parameter guide</a>
 for parameter selection and
 <a href=https://yuhi-sa.github.io/en/posts/20261011_fft_amplitude_scaling/1/>FFT amplitude correction</a>
-when the desired result is a sinusoid&rsquo;s peak amplitude.</p><p><strong>The example uses synthetic data, not measurements from a device.</strong> It combines 64 Hz and 192 Hz sinusoids, white noise, and a constant offset so that its results can be checked.</p><p><img src=/posts/20261213_psd_band_rms/band_rms.png alt="Synthetic acceleration and its Welch PSD, with the 40–90 Hz integration band shaded and its RMS shown"></p><h2 id=fix-the-units-and-the-meaning-of-rms-first>Fix the units and the meaning of RMS first</h2><p>For a one-sided acceleration PSD \(S_{aa}(f)\)
+when the desired result is a sinusoid&rsquo;s peak amplitude.</p><p><strong>The example uses synthetic data, not measurements from a device.</strong> It combines 64 Hz and 192 Hz sinusoids, white noise, and a constant offset so that its results can be checked.</p><p><img src=/posts/20261213_psd_band_rms/band_rms.png alt="Synthetic acceleration and its Welch PSD, with the 40–90 Hz integration band shaded and its RMS shown" width=1440 height=960 decoding=async></p><h2 id=fix-the-units-and-the-meaning-of-rms-first>Fix the units and the meaning of RMS first</h2><p>For a one-sided acceleration PSD \(S_{aa}(f)\)
 , band mean square and RMS are</p>\[
 P_B=\int_{f_L}^{f_H}S_{aa}(f)\,df,
 \qquad a_{B,\mathrm{RMS}}=\sqrt{P_B}.

@@ -598,7 +598,7 @@ f(\mathbf{x}) = \begin{bmatrix} p_x + \frac{v}{\omega}\sin(\theta + \omega \Delt
 でちょうど \(W_0^{(c)}=0\)
 となり、\(n>9\)
 では中心点の重みが負に転じ、\(n\)
-の増加とともにその絶対値も大きくなっていきます。一方、CKFの重みは常に正で、状態次元が増えるほど単調に小さくなるだけです。この関係を可視化したものが下図です。</p><p><img src=/posts/20260215_CKF/ckf_ukf_weight_stability.png alt="次元 n の増加に伴う UKF の重みの符号反転と CKF の重みの安定性"></p><p>赤線（UKFの中心点の共分散重み）は \(n\)
+の増加とともにその絶対値も大きくなっていきます。一方、CKFの重みは常に正で、状態次元が増えるほど単調に小さくなるだけです。この関係を可視化したものが下図です。</p><p><img src=/posts/20260215_CKF/ckf_ukf_weight_stability.png alt="次元 n の増加に伴う UKF の重みの符号反転と CKF の重みの安定性" width=1350 height=825 decoding=async></p><p>赤線（UKFの中心点の共分散重み）は \(n\)
 とともに単調に減少して \(n=9\)
 で符号を反転し、以降は負の方向に発散していきます。橙線（UKFの非中心点の重み、この \(\kappa=3-n\)
 の設定では \(1/6\)

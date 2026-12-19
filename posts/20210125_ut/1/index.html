@@ -351,7 +351,7 @@ E[Y] = \mu_1\mu_2 + \Sigma_{12}
 </span></span><span class=line><span class=cl><span class=err>解析解</span><span class=p>:</span> <span class=n>true_mean2</span><span class=o>=</span><span class=mf>1.5</span><span class=p>,</span> <span class=n>true_var2</span><span class=o>=</span><span class=mf>7.25</span>
 </span></span><span class=line><span class=cl><span class=err>モンテカルロ</span><span class=p>:</span> <span class=err>平均</span><span class=o>=</span><span class=mf>1.5015</span><span class=p>,</span> <span class=err>分散</span><span class=o>=</span><span class=mf>7.2674</span>
 </span></span></code></pre></div><p>この例でも、UTの平均推定値1.5は解析解・モンテカルロ法と完全に一致する一方、分散推定値2.64は真の値7.25を大きく下回っています。以下の図は、この非特異な例における5個のシグマ点の配置（左）と、非線形変換後の出力分布（右）を可視化したものです（可視化専用に \(N=20{,}000\)
-のモンテカルロサンプルを別途生成しています）。</p><p><img src=/posts/20210125_UT/ut_sigma_points.png alt=シグマ点の配置と非線形変換後の分布：UTの平均は厳密に一致し分散は過小評価される></p><p>左図では、たった5個のシグマ点（青丸・青ひし形）が、20,000個中1,500個を描画したモンテカルロサンプル（緑の点群）が張る95%共分散楕円（灰色破線）を過不足なく代表していることがわかります。右図では、変換後の出力 \(Y=X_1X_2\)
+のモンテカルロサンプルを別途生成しています）。</p><p><img src=/posts/20210125_UT/ut_sigma_points.png alt=シグマ点の配置と非線形変換後の分布：UTの平均は厳密に一致し分散は過小評価される width=1890 height=810 decoding=async></p><p>左図では、たった5個のシグマ点（青丸・青ひし形）が、20,000個中1,500個を描画したモンテカルロサンプル（緑の点群）が張る95%共分散楕円（灰色破線）を過不足なく代表していることがわかります。右図では、変換後の出力 \(Y=X_1X_2\)
 のヒストグラム（緑）に対して、UTの平均推定値（青破線）が真の平均（オレンジ実線）と完全に重なる一方、UTの \(\pm1\sigma\)
 幅（青帯）が真の \(\pm1\sigma\)
 幅（オレンジ帯）よりも明らかに狭く、分散を過小評価している様子が視覚的に確認できます。</p><h2 id=落とし穴負の重みと不正な共分散推定>落とし穴：負の重みと不正な共分散推定</h2><p>式(6)を見ると、\(\lambda&lt;0\)

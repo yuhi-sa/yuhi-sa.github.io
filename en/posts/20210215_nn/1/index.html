@@ -260,7 +260,7 @@ at each layer after a single backward pass, for sigmoid and ReLU activations.</p
 </span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl>ReLU:     layer0=6.106e-02  layer1=5.718e-02  layer2=5.403e-02  ...  layer9=6.160e-02
 </span></span><span class=line><span class=cl>          ratio (layer0 / layer9) = 9.912e-01
-</span></span></code></pre></div><p><img src=/posts/20210215_NN/vanishing_gradient.png alt="Layer-wise weight gradient norm (log scale) in a 10-layer MLP. Sigmoid’s gradient decays exponentially toward the input, spanning six orders of magnitude between layer 0 and layer 9, while ReLU keeps roughly constant gradient norms across all layers"></p><p>With sigmoid, the gradient norm at layer 9 (closest to the output) is \(0.73\)
+</span></span></code></pre></div><p><img src=/posts/20210215_NN/vanishing_gradient.png alt="Layer-wise weight gradient norm (log scale) in a 10-layer MLP. Sigmoid’s gradient decays exponentially toward the input, spanning six orders of magnitude between layer 0 and layer 9, while ReLU keeps roughly constant gradient norms across all layers" width=1125 height=750 decoding=async></p><p>With sigmoid, the gradient norm at layer 9 (closest to the output) is \(0.73\)
 , while at layer 0 (closest to the input) it is only \(1.3\times 10^{-6}\)
 — a decay of roughly <strong>570,000×</strong> (ratio \(1.7\times10^{-6}\)
 ). This is exactly the effect predicted by equation (17): a factor of \(\sigma'\le 0.25\)

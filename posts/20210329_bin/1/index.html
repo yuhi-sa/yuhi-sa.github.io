@@ -87,7 +87,7 @@ July 19, 2026
 の重みを持ちます。</p><p>次の図は、8ビット2の補数表現で \(-19\)
 を表す <code>0b11101101</code> の例です。符号ビット（赤）が \(-128\)
 の重みを持ち、残り7ビット（青）が通常通りの重みを持つことで、全体の合計が \(-19\)
-になる様子を示しています。</p><p><img src=/posts/20210329_Bin/twos_complement_layout.png alt="8ビット2の補数表現の例。符号ビット（赤、bit 7）の重みが-128、残り7ビット（青）は通常の2進数と同じ重みを持ち、合計すると-19になる"></p><p>実際にPythonで8ビット2の補数を再現してみましょう。<code>& 0xFF</code> で下位8ビットにマスクし、最上位ビット（<code>0x80</code>）が立っていれば \(2^8 = 256\)
+になる様子を示しています。</p><p><img src=/posts/20210329_Bin/twos_complement_layout.png alt="8ビット2の補数表現の例。符号ビット（赤、bit 7）の重みが-128、残り7ビット（青）は通常の2進数と同じ重みを持ち、合計すると-19になる" width=1440 height=512 decoding=async></p><p>実際にPythonで8ビット2の補数を再現してみましょう。<code>& 0xFF</code> で下位8ビットにマスクし、最上位ビット（<code>0x80</code>）が立っていれば \(2^8 = 256\)
 を引くことで、8ビット符号付き整数の値を再現できます。</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=k>def</span> <span class=nf>to_int8</span><span class=p>(</span><span class=n>n</span><span class=p>):</span>
 </span></span><span class=line><span class=cl>    <span class=n>n</span> <span class=o>=</span> <span class=n>n</span> <span class=o>&amp;</span> <span class=mh>0xFF</span>
 </span></span><span class=line><span class=cl>    <span class=k>if</span> <span class=n>n</span> <span class=o>&amp;</span> <span class=mh>0x80</span><span class=p>:</span>

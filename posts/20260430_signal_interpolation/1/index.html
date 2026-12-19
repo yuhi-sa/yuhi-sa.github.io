@@ -202,7 +202,7 @@ ms の範囲でLinear/Cubicが真の信号から急速に乖離しています�
 </span></span></code></pre></div><p>サンプル数20点（\(f_s = 500\)
 Hz、区間40 ms）に対して、Linear のRMSEが最も大きく（\(0.2283\)
 ）、Sinc が最小（\(0.0607\)
-）という理論通りの序列が確認できます。注目すべきは <strong>Cubic と Spline のRMSEが小数第4位まで完全に一致している</strong>点です。これは前節で述べた通り、<code>interp1d(kind="cubic")</code> と <code>CubicSpline</code> がどちらも内部的に3次スプライン補間を実装しているため、境界条件が影響しない範囲ではほぼ同一の結果を返すという事実の実測的な裏付けです。</p><p><img src=/posts/20260430_signal_interpolation/reconstruction_comparison.png alt=sinc・線形・キュービック補間による信号再構成の比較。サンプル点(黒丸)から真の信号(灰色)をどれだけ正確に復元できているかを示す></p><p>図から、Linear（青破線）がサンプル間で直線的にカクカクと近似しているのに対し、Cubic（緑破線）とSinc（紫実線）は真の信号（灰色）にほぼ重なっていることが視覚的に確認できます。また \(t > 38\)
+）という理論通りの序列が確認できます。注目すべきは <strong>Cubic と Spline のRMSEが小数第4位まで完全に一致している</strong>点です。これは前節で述べた通り、<code>interp1d(kind="cubic")</code> と <code>CubicSpline</code> がどちらも内部的に3次スプライン補間を実装しているため、境界条件が影響しない範囲ではほぼ同一の結果を返すという事実の実測的な裏付けです。</p><p><img src=/posts/20260430_signal_interpolation/reconstruction_comparison.png alt=sinc・線形・キュービック補間による信号再構成の比較。サンプル点(黒丸)から真の信号(灰色)をどれだけ正確に復元できているかを示す width=1500 height=750 decoding=async></p><p>図から、Linear（青破線）がサンプル間で直線的にカクカクと近似しているのに対し、Cubic（緑破線）とSinc（紫実線）は真の信号（灰色）にほぼ重なっていることが視覚的に確認できます。また \(t > 38\)
 ms の右端では、範囲外への外挿によってLinearとCubicが真の信号から急速に乖離しており、外挿の危険性が図からも読み取れます。</p><p>ナイキスト周波数（250 Hz）以下の成分しか含まないようにすれば sinc 補間は理論的に完全再構成を与えますが、有限長で打ち切るためエッジ近傍では誤差が増えます。実用的には<strong>信号の中央部に対して sinc を、両端に対して線形/スプラインを使う</strong>ハイブリッドアプローチが取られます。</p><h2 id=補間誤差のオーバーサンプリング比依存性>補間誤差のオーバーサンプリング比依存性</h2><p>前節のRMSEは単一のサンプリング周波数（500 Hz）での比較でした。ここでは観測窓の長さを40 msに固定したまま、サンプリング周波数 \(f_s\)
 を変化させたときに各補間手法のRMSEがどう変化するかを調べます。オーバーサンプリング比を</p>\[
 r = f_s / 2f_{\max}
@@ -252,7 +252,7 @@ Hz）と定義します。</p><div class=highlight><pre tabindex=0 class=chroma>
 </span></span><span class=line><span class=cl>Spline [&#39;0.16042&#39;, &#39;0.41156&#39;, &#39;0.07786&#39;, &#39;0.23704&#39;, &#39;0.16533&#39;, &#39;0.09354&#39;, &#39;0.02657&#39;, &#39;0.00736&#39;, &#39;0.00086&#39;, &#39;0.00030&#39;, &#39;0.00009&#39;]
 </span></span><span class=line><span class=cl>Sinc [&#39;0.06711&#39;, &#39;0.07921&#39;, &#39;0.06810&#39;, &#39;0.05617&#39;, &#39;0.04945&#39;, &#39;0.04489&#39;, &#39;0.03875&#39;, &#39;0.03455&#39;, &#39;0.03000&#39;, &#39;0.02474&#39;, &#39;0.01802&#39;]
 </span></span><span class=line><span class=cl>oversampling ratio r: [&#39;1.06&#39;, &#39;1.25&#39;, &#39;1.39&#39;, &#39;1.67&#39;, &#39;1.94&#39;, &#39;2.22&#39;, &#39;2.78&#39;, &#39;3.33&#39;, &#39;4.17&#39;, &#39;5.56&#39;, &#39;8.33&#39;]
-</span></span></code></pre></div><p><img src=/posts/20260430_signal_interpolation/rmse_vs_oversampling.png alt="補間誤差(RMSE、対数軸)とオーバーサンプリング比 r=fs/2fmaxの関係。CubicとSplineは完全に重なっており、rが大きくなるほどSincより急速に誤差が減少する"></p><p>この結果には、素朴な直感（「sincは理想的だから常に最良」）を裏切る興味深い事実が現れています。オーバーサンプリング比 \(r\)
+</span></span></code></pre></div><p><img src=/posts/20260430_signal_interpolation/rmse_vs_oversampling.png alt="補間誤差(RMSE、対数軸)とオーバーサンプリング比 r=fs/2fmaxの関係。CubicとSplineは完全に重なっており、rが大きくなるほどSincより急速に誤差が減少する" width=1500 height=750 loading=lazy decoding=async></p><p>この結果には、素朴な直感（「sincは理想的だから常に最良」）を裏切る興味深い事実が現れています。オーバーサンプリング比 \(r\)
 が大きくなるほど、Cubic/SplineのRMSEはSincより急速に減少し、\(r=8.33\)
 では Cubic/Spline のRMSE（\(0.00009\)
 ）がSinc（\(0.01802\)
@@ -361,7 +361,7 @@ Hz）と定義します。</p><div class=highlight><pre tabindex=0 class=chroma>
 </span></span><span class=line><span class=cl><span class=n>ax</span><span class=o>.</span><span class=n>grid</span><span class=p>(</span><span class=kc>True</span><span class=p>,</span> <span class=n>alpha</span><span class=o>=</span><span class=mf>0.3</span><span class=p>)</span>
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>tight_layout</span><span class=p>()</span>
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>show</span><span class=p>()</span>
-</span></span></code></pre></div><p><img src=/posts/20260430_signal_interpolation/spectrum_comparison.png alt=補間手法ごとのスペクトル比較（対数軸）。Linearは200Hz以上で緩やかにしか減衰せずピークが残るが、Sincは急峻に減衰する></p><p>図から、Sinc（紫）が200 Hz以上でほぼ単調に、しかも最も急峻に減衰しているのに対し、Linear（青）は600〜900 Hz付近にも目に見えるピークが残っており、\(\text{sinc}^2\)
+</span></span></code></pre></div><p><img src=/posts/20260430_signal_interpolation/spectrum_comparison.png alt=補間手法ごとのスペクトル比較（対数軸）。Linearは200Hz以上で緩やかにしか減衰せずピークが残るが、Sincは急峻に減衰する width=1500 height=600 loading=lazy decoding=async></p><p>図から、Sinc（紫）が200 Hz以上でほぼ単調に、しかも最も急峻に減衰しているのに対し、Linear（青）は600〜900 Hz付近にも目に見えるピークが残っており、\(\text{sinc}^2\)
 ロールオフの緩やかさ（前述の証明の通り \(O(1/f^2)\)
 にとどまる）が高周波の漏れ込みとして視覚化されています。Cubic（緑）はLinearとSincの中間の減衰特性を示しています。</p><h2 id=最新研究動向>最新研究動向</h2><p>古典的な補間理論（sinc・線形・多項式・スプライン）は、あくまで<strong>規則的な時間グリッド上の帯域制限信号</strong>を前提としています。近年はこの前提を拡張する研究が進んでいます。</p><p>Shabanov et al. (2024) &ldquo;BANF: Band-limited Neural Fields for Levels of Detail Reconstruction&rdquo;（CVPR 2024、
 <a href=https://theialab.github.io/banf/>プロジェクトページ</a>

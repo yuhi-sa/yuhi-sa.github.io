@@ -153,7 +153,7 @@ C\xi_i - \alpha_i\xi_i - \mu_i\xi_i = \xi_i(C - \alpha_i - \mu_i) = 0 \quad (\be
 程度、SMOソルバーの収束許容誤差 <code>tol</code> に起因）であり、境界サポートベクター（\(\alpha_i=C\)
 ）はマージン内部から誤分類側まで幅広く分布し、非サポートベクター（\(\alpha_i=0\)
 ）は全てマージンの外側（functional margin \(> 1\)
-）に収まっています。理論から導いた3分類が、学習済みモデルの中で寸分違わず再現されていることが確認できました。</p><p>下図はこの検証結果を可視化したものです。</p><p><img src=/posts/20260226_svm/kkt_complementary_slackness.png alt=サポートベクターの3分類とKKT相補性条件の可視化></p><p>左図(a)は決定境界とマージン境界、および3種類のサポートベクター（灰色=非SV、青=自由SV、赤=境界SV）を示しています。自由SV（青）がちょうどマージン境界の破線上に並んでいることが視覚的にも確認できます。右図(b)は横軸をfunctional margin \(y_i(\mathbf{w}\cdot\mathbf{x}_i+b)\)
+）に収まっています。理論から導いた3分類が、学習済みモデルの中で寸分違わず再現されていることが確認できました。</p><p>下図はこの検証結果を可視化したものです。</p><p><img src=/posts/20260226_svm/kkt_complementary_slackness.png alt=サポートベクターの3分類とKKT相補性条件の可視化 width=1859 height=919 decoding=async></p><p>左図(a)は決定境界とマージン境界、および3種類のサポートベクター（灰色=非SV、青=自由SV、赤=境界SV）を示しています。自由SV（青）がちょうどマージン境界の破線上に並んでいることが視覚的にも確認できます。右図(b)は横軸をfunctional margin \(y_i(\mathbf{w}\cdot\mathbf{x}_i+b)\)
 、縦軸を \(\alpha_i\)
 として全40点をプロットしたもので、非SVは \(\alpha_i=0\)
 の水平線上（margin \(>1\)
@@ -208,7 +208,7 @@ C\xi_i - \alpha_i\xi_i - \mu_i\xi_i = \xi_i(C - \alpha_i - \mu_i) = 0 \quad (\be
 </span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>tight_layout</span><span class=p>()</span>
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>show</span><span class=p>()</span>
-</span></span></code></pre></div><p><img src=/posts/20260226_svm/kernel_comparison.png alt=線形・RBF・多項式カーネルによるSVM決定境界の比較></p><p><code>make_moons</code> の三日月型データに対して、テストデータでの精度は線形カーネルが0.900、RBFカーネルが0.933、多項式カーネルが0.889でした。線形カーネルは直線的な境界しか引けないため三日月の湾曲部で誤分類が生じる一方、RBFカーネルはデータの非線形構造に沿った滑らかな境界を学習でき、この設定では最も高い精度を達成しています。</p><h2 id=ハイパーパラメータ>ハイパーパラメータ</h2><h3 id=c正則化パラメータ>C（正則化パラメータ）</h3><ul><li><strong>大きいC</strong>: マージンが小さく、訓練データの誤分類を厳しく罰する → 過学習のリスク</li><li><strong>小さいC</strong>: マージンが大きく、一部の誤分類を許容 → 未学習のリスク</li></ul><p>式(8)の \(\mu_i = C - \alpha_i\)
+</span></span></code></pre></div><p><img src=/posts/20260226_svm/kernel_comparison.png alt=線形・RBF・多項式カーネルによるSVM決定境界の比較 width=2250 height=690 loading=lazy decoding=async></p><p><code>make_moons</code> の三日月型データに対して、テストデータでの精度は線形カーネルが0.900、RBFカーネルが0.933、多項式カーネルが0.889でした。線形カーネルは直線的な境界しか引けないため三日月の湾曲部で誤分類が生じる一方、RBFカーネルはデータの非線形構造に沿った滑らかな境界を学習でき、この設定では最も高い精度を達成しています。</p><h2 id=ハイパーパラメータ>ハイパーパラメータ</h2><h3 id=c正則化パラメータ>C（正則化パラメータ）</h3><ul><li><strong>大きいC</strong>: マージンが小さく、訓練データの誤分類を厳しく罰する → 過学習のリスク</li><li><strong>小さいC</strong>: マージンが大きく、一部の誤分類を許容 → 未学習のリスク</li></ul><p>式(8)の \(\mu_i = C - \alpha_i\)
 からもわかる通り、\(C\)
 は \(\alpha_i\)
 の上限そのものであり、境界サポートベクター（\(\alpha_i=C\)

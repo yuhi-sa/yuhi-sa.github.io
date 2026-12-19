@@ -267,7 +267,7 @@ dB、RLSは\(13.97\)
 dB改善し、MSEを\(1/25\)
 程度まで低減できています。NLMSは\(\tilde\mu=0.1\)
 の設定では\(11.20\)
-dB改善にとどまり、LMS・RLSよりやや劣る結果です（この理由は後述の「エッジケースと実務上の注意点」で数値的に検証します）。波形で確認すると次のようになります。</p><p><img src=/posts/20260310_adaptive_filter/noise_cancellation_waveforms.png alt=観測信号（信号+ノイズ）とLMS/NLMS/RLSそれぞれの出力を目的信号と重ねた比較。RLSとLMSはノイズ除去後の波形が目的信号にほぼ重なるのに対し、NLMSはやや残留ノイズが多い></p><p>誤差信号 \(e(n)\)
+dB改善にとどまり、LMS・RLSよりやや劣る結果です（この理由は後述の「エッジケースと実務上の注意点」で数値的に検証します）。波形で確認すると次のようになります。</p><p><img src=/posts/20260310_adaptive_filter/noise_cancellation_waveforms.png alt=観測信号（信号+ノイズ）とLMS/NLMS/RLSそれぞれの出力を目的信号と重ねた比較。RLSとLMSはノイズ除去後の波形が目的信号にほぼ重なるのに対し、NLMSはやや残留ノイズが多い width=1650 height=1500 decoding=async></p><p>誤差信号 \(e(n)\)
 がノイズ除去後の信号に対応します。上から2〜4段目を見ると、LMSとRLSは目的信号の正弦波形にほぼ重なるまで残留ノイズが減少しているのに対し、NLMSはやや振幅の揺らぎが残っていることが視覚的にも確認できます。</p><h2 id=収束曲線の可視化>収束曲線の可視化</h2><p>各アルゴリズムの収束速度を学習曲線（目的信号からの誤差の移動平均）で比較します。</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>numpy</span> <span class=k>as</span> <span class=nn>np</span>
 </span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl><span class=k>def</span> <span class=nf>lms_filter</span><span class=p>(</span><span class=n>x</span><span class=p>,</span> <span class=n>d</span><span class=p>,</span> <span class=n>M</span><span class=p>,</span> <span class=n>mu</span><span class=p>):</span>
@@ -343,7 +343,7 @@ dB改善にとどまり、LMS・RLSよりやや劣る結果です（この理由
 サンプルで最も遅いという結果でした。理論通りRLSが最速ですが、この設定（\(M=8\)
 、白色雑音入力）ではLMSとの差はそれほど大きくありません。固有値拡散が大きい入力（強く自己相関した信号）ではこの差がさらに拡大することが
 <a href=https://yuhi-sa.github.io/posts/20260501_lms_nlms/1/>LMS／NLMSアルゴリズムの理論とPython実装</a>
-の実行検証で示されています。</p><p><img src=/posts/20260310_adaptive_filter/learning_curves.png alt=LMS・NLMS・RLSの学習曲線（目的信号からの二乗誤差、30サンプル移動平均、対数軸）。RLSが最も早く低いフロアに到達し、NLMSは他の2つよりやや高いフロアに留まる></p><h2 id=エッジケースと実務上の注意点>エッジケースと実務上の注意点</h2><p>ここまでの理論と実装だけでは見えてこない、実務でつまずきやすい3つの注意点を数値で確認します。</p><h3 id=1-nlmsのステップサイズと定常誤差のトレードオフ>1. NLMSのステップサイズと定常誤差のトレードオフ</h3><p>NLMSの収束条件は入力パワーに依存しない \(0 &lt; \tilde\mu &lt; 2\)
+の実行検証で示されています。</p><p><img src=/posts/20260310_adaptive_filter/learning_curves.png alt=LMS・NLMS・RLSの学習曲線（目的信号からの二乗誤差、30サンプル移動平均、対数軸）。RLSが最も早く低いフロアに到達し、NLMSは他の2つよりやや高いフロアに留まる width=1500 height=825 loading=lazy decoding=async></p><h2 id=エッジケースと実務上の注意点>エッジケースと実務上の注意点</h2><p>ここまでの理論と実装だけでは見えてこない、実務でつまずきやすい3つの注意点を数値で確認します。</p><h3 id=1-nlmsのステップサイズと定常誤差のトレードオフ>1. NLMSのステップサイズと定常誤差のトレードオフ</h3><p>NLMSの収束条件は入力パワーに依存しない \(0 &lt; \tilde\mu &lt; 2\)
 ですが、「\(2\)
 未満なら安全」という理解だけでは不十分です。定常状態でのミスアジャストメント（超過MSE比）は近似的に \(M \approx \tilde\mu / (2 - \tilde\mu)\)
 で与えられ、\(\tilde\mu\)

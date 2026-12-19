@@ -150,7 +150,7 @@ Hz、\(N \in \{2, 4, 6, 8\}\)
 dB とまったく同一であることが確認できます（式 \((1)\)
 から \(|H(j\Omega_c)|^2 = 1/2\)
 となるのは \(N\)
-に依存しないため）。周波数特性を次数別に重ねてプロットすると、ロールオフの傾きの違いが視覚的にも明確です。</p><p><img src=/posts/20260226_butterworth/order_comparison.png alt="バターワースフィルタの次数別周波数特性（fc=100Hz）"></p><p>次に、\(10f_c\)
+に依存しないため）。周波数特性を次数別に重ねてプロットすると、ロールオフの傾きの違いが視覚的にも明確です。</p><p><img src=/posts/20260226_butterworth/order_comparison.png alt="バターワースフィルタの次数別周波数特性（fc=100Hz）" width=1350 height=930 decoding=async></p><p>次に、\(10f_c\)
 から \(100f_c\)
 の区間（1デカード）でのゲイン変化量から実測ロールオフを求め、理論値 \(-20N\)
 dB/decade と比較します。</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>numpy</span> <span class=k>as</span> <span class=nn>np</span>
@@ -176,7 +176,7 @@ dB/decade と比較します。</p><div class=highlight><pre tabindex=0 class=ch
 </span></span><span class=line><span class=cl>N=4: 理論値 -80 dB/decade, 実測値 -81.159 dB/decade, 差分 -1.159 dB
 </span></span><span class=line><span class=cl>N=6: 理論値 -120 dB/decade, 実測値 -121.738 dB/decade, 差分 -1.738 dB
 </span></span><span class=line><span class=cl>N=8: 理論値 -160 dB/decade, 実測値 -162.317 dB/decade, 差分 -2.317 dB
-</span></span></code></pre></div><p><img src=/posts/20260226_butterworth/rolloff_verification.png alt=次数ごとのロールオフ勾配：理論値と実測値の比較></p><p><strong>エッジケース</strong>: 次数が上がるほど理論値からのずれが大きくなっています。これはアナログプロトタイプが正確に \(-20N\)
+</span></span></code></pre></div><p><img src=/posts/20260226_butterworth/rolloff_verification.png alt=次数ごとのロールオフ勾配：理論値と実測値の比較 width=1200 height=825 loading=lazy decoding=async></p><p><strong>エッジケース</strong>: 次数が上がるほど理論値からのずれが大きくなっています。これはアナログプロトタイプが正確に \(-20N\)
 dB/decade に従うのに対し、双一次変換によるデジタル化では高周波側の周波数軸が対数的に圧縮される（ワーピングの影響）ためです。実際、同じフィルタを <code>signal.butter(..., analog=True)</code> でアナログ設計のまま評価すると、\(10f_c\)
 〜\(100f_c\)
 の勾配は \(N=2,4,6,8\)

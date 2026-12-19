@@ -27,13 +27,13 @@ x_i(t+1) = x_i(t) + v_i(t+1)
 \]<ul><li>\(w\)
 : 慣性係数（現在の速度をどの程度維持するか）</li><li>\(C_1, C_2\)
 : 認知係数・社会的係数</li><li>\(r_1, r_2 \sim U[0,1]\)
-: 一様乱数</li></ul><p><img src=/posts/20210107_pso_tcpso/fig1.png alt=PSOにおける粒子の速度更新の概念図></p><p>以下は、PSOで最適解 \((0,0)\)
+: 一様乱数</li></ul><p><img src=/posts/20210107_pso_tcpso/fig1.png alt=PSOにおける粒子の速度更新の概念図 width=846 height=754 decoding=async></p><p>以下は、PSOで最適解 \((0,0)\)
 を探索した例です。収束は速いものの、粒子が一点に集中し、局所解に陥っている様子がわかります（慣性重み・係数と収束/発散の関係の厳密な導出は
 <a href=https://yuhi-sa.github.io/posts/20260501_pso/1/>PSOの数理とPython実装</a>
 を参照してください）。</p><ul><li>\(t=0\)
-<img src=/posts/20210107_pso_tcpso/fig2.png alt="PSO探索結果 t=0（初期状態）"></li><li>\(t=250\)
-<img src=/posts/20210107_pso_tcpso/fig3.png alt="PSO探索結果 t=250（収束途中）"></li><li>\(t=500\)
-<img src=/posts/20210107_pso_tcpso/fig4.png alt="PSO探索結果 t=500（局所解に収束）"></li></ul><hr><h2 id=協調型二群粒子群最適化-tcpso>協調型二群粒子群最適化 (TCPSO)</h2><p>TCPSOは、役割の異なる2つの粒子群、大域的な探索を行う<strong>マスター粒子群</strong>と、集中的な探索を行う<strong>スレーブ粒子群</strong>を用いる点に特徴があります。</p><h3 id=粒子の更新則>粒子の更新則</h3><ul><li><p><strong>スレーブ粒子群 (Slave Swarm)</strong>
+<img src=/posts/20210107_pso_tcpso/fig2.png alt="PSO探索結果 t=0（初期状態）" width=1280 height=1024 loading=lazy decoding=async></li><li>\(t=250\)
+<img src=/posts/20210107_pso_tcpso/fig3.png alt="PSO探索結果 t=250（収束途中）" width=1280 height=1024 loading=lazy decoding=async></li><li>\(t=500\)
+<img src=/posts/20210107_pso_tcpso/fig4.png alt="PSO探索結果 t=500（局所解に収束）" width=1280 height=1024 loading=lazy decoding=async></li></ul><hr><h2 id=協調型二群粒子群最適化-tcpso>協調型二群粒子群最適化 (TCPSO)</h2><p>TCPSOは、役割の異なる2つの粒子群、大域的な探索を行う<strong>マスター粒子群</strong>と、集中的な探索を行う<strong>スレーブ粒子群</strong>を用いる点に特徴があります。</p><h3 id=粒子の更新則>粒子の更新則</h3><ul><li><p><strong>スレーブ粒子群 (Slave Swarm)</strong>
 スレーブ粒子群は、慣性項 \(w\)
 を<strong>持たず</strong>、群れ全体の最良位置 \(P_G(t)\)
 に強く引き寄せられます。これにより、有望な領域を集中的に探索する役割を担います。</p>\[
@@ -41,14 +41,14 @@ v_i^S(t+1) = C_1^S r_1 (P_i^S(t) - x_i^S(t)) + C_2^S r_2 (P_G(t) - x_i^S(t))
 \]
 \[
 x_i^S(t+1) = x_i^S(t) + v_i^S(t+1)
-\]<p><img src=/posts/20210107_pso_tcpso/fig5.png alt=スレーブ粒子群の速度更新の概念図></p></li><li><p><strong>マスター粒子群 (Master Swarm)</strong>
+\]<p><img src=/posts/20210107_pso_tcpso/fig5.png alt=スレーブ粒子群の速度更新の概念図 width=674 height=540 loading=lazy decoding=async></p></li><li><p><strong>マスター粒子群 (Master Swarm)</strong>
 マスター粒子群は、スレーブ粒子群の最良位置 \(P_G^S(t)\)
 の情報も利用します。これにより、スレーブ群が見つけた有望な領域を参考にしつつも、慣性項によって探索の多様性を維持し、大域的な探索を行います。</p>\[
 v_i^M(t+1) = w^M v_i^M(t) + C_1^M r_1 (P_i^M(t) - x_i^M(t)) + C_2^M r_2 (P_G^S(t) - x_i^M(t)) + C_3^M r_3 (P_G(t) - x_i^M(t))
 \]
 \[
 x_i^M(t+1) = x_i^M(t) + v_i^M(t+1)
-\]<p><img src=/posts/20210107_pso_tcpso/fig6.png alt=マスター粒子群の速度更新の概念図></p></li></ul><p>スレーブ群の高速な収束性と、マスター群の多様性維持能力を組み合わせることで、効率的な探索を実現するというのがTCPSOの狙いです。以下ではこの狙いがなぜ数式のレベルで成立するのかを導出します。</p><h2 id=収束性の導出>収束性の導出</h2><p>標準PSOの安定性解析（
+\]<p><img src=/posts/20210107_pso_tcpso/fig6.png alt=マスター粒子群の速度更新の概念図 width=602 height=426 loading=lazy decoding=async></p></li></ul><p>スレーブ群の高速な収束性と、マスター群の多様性維持能力を組み合わせることで、効率的な探索を実現するというのがTCPSOの狙いです。以下ではこの狙いがなぜ数式のレベルで成立するのかを導出します。</p><h2 id=収束性の導出>収束性の導出</h2><p>標準PSOの安定性解析（
 <a href=https://yuhi-sa.github.io/posts/20260501_pso/1/>PSOの数理とPython実装 §収束・発散の安定性解析</a>
 ）と同じ手法——1次元・1粒子への単純化、pbest/gbestを固定点 \(p\)
 とみなす局所安定性解析、乱数をその期待値 \(0.5\)
@@ -255,7 +255,7 @@ w^M &lt; 1, \qquad 0 &lt; C_1^M + C_2^M + C_3^M &lt; 4(1 + w^M)
 </span></span></code></pre></div><p>20シードで平均すると、スレーブ群が「初期値の1%未満」まで収束するのに要する反復数は平均 <strong>7.2回</strong>、対してマスター群は500反復経過しても収束条件（初期値の1%未満）に到達しませんでした。これはまさに教科書的な説明——スレーブ群がdeadbeatに近い速さで局所最適に凝集し、マスター群がその後も広く探索を続ける——を数値的に裏付けています。</p><p><strong>(b) 速度クリッピング＋小集団構成</strong>（\(v_{\max}\)
 クリップあり、スレーブ・マスターとも20粒子、10次元Rastrigin、seed=42）では様相が異なります。</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-fallback data-lang=fallback><span class=line><span class=cl>slave  collapse_iter=201（1%閾値に未到達）  final_diversity=4.606724e-02
 </span></span><span class=line><span class=cl>master collapse_iter=82                      final_diversity=3.779736e-11
-</span></span></code></pre></div><p>30シード平均では、スレーブ群の多様性崩壊は平均<strong>100.5反復</strong>、マスター群は平均<strong>95.8反復</strong>と、<strong>ほぼ差がありません</strong>。これは重要な注意点です。原論文の設定（速度クリッピングなし・大集団・単峰性の原点探索）では「スレーブ高速収束・マスター多様性維持」という役割分担が明確に成立しますが、速度クリッピングを加えた多峰性・小集団の設定では、この役割分担の効果が薄れ、むしろスレーブ群の方が収束しきれずに多様性を保持し続けるケースすらあります。これは、クリッピングがスレーブ群の「1ステップで収束する」という理論上の性質（deadbeat）を阻害し、離散的なステップでしか近づけなくなるためです。<strong>TCPSOを実務で使う際は、原論文の理想化された前提（無制限の速度・十分な集団サイズ）が崩れると、教科書的な説明どおりの挙動にならない場合がある点に注意が必要です。</strong></p><p>下図は、(a) 評価回数を揃えた場合の標準PSO対TCPSOの収束曲線と、(b) 原論文設定でのスレーブ/マスター群の収束速度差を可視化したものです。</p><p><img src=/posts/20210107_pso_tcpso/tcpso_convergence_diversity.png alt="TCPSOの実行検証：(a) 評価回数を揃えたRastrigin(10D)でのPSOとTCPSOの収束曲線比較、(b) 原論文設定でのスレーブ群・マスター群の収束速度の違い"></p><h2 id=エッジケース注意点>エッジケース・注意点</h2><ul><li><strong>小集団ではTCPSOが標準PSOに劣ることがある</strong>（検証1）。スレーブ群が実質的に探索に寄与しなくなるため、総粒子数を増やすか、スレーブ群の割合を減らす（例: スレーブ:マスター = 1:3 など）調整が必要です。</li><li><strong>速度クリッピングの有無で挙動が大きく変わる</strong>（検証4）。原論文はクリッピングを想定していませんが、実務上は発散防止のためクリッピングを入れることが多く、その場合スレーブ群のdeadbeat的収束が鈍ります。</li><li><strong>高次元・多峰性問題でこそ真価を発揮する</strong>（検証2）。単峰性で低次元の問題では標準PSOで十分なことが多く、TCPSOの複雑さに見合うメリットが得られにくい場合があります。</li><li><strong>サブ群間の情報交換頻度がボトルネックになりうる</strong>。動的マルチスワームPSOに関する研究（後述）では、サブ群間で情報を交換しすぎると全サブ群が同時に早期収束してしまう「頻度のジレンマ」が指摘されています。TCPSOでもスレーブ→マスターへの情報伝達（\(P_G^S\)
+</span></span></code></pre></div><p>30シード平均では、スレーブ群の多様性崩壊は平均<strong>100.5反復</strong>、マスター群は平均<strong>95.8反復</strong>と、<strong>ほぼ差がありません</strong>。これは重要な注意点です。原論文の設定（速度クリッピングなし・大集団・単峰性の原点探索）では「スレーブ高速収束・マスター多様性維持」という役割分担が明確に成立しますが、速度クリッピングを加えた多峰性・小集団の設定では、この役割分担の効果が薄れ、むしろスレーブ群の方が収束しきれずに多様性を保持し続けるケースすらあります。これは、クリッピングがスレーブ群の「1ステップで収束する」という理論上の性質（deadbeat）を阻害し、離散的なステップでしか近づけなくなるためです。<strong>TCPSOを実務で使う際は、原論文の理想化された前提（無制限の速度・十分な集団サイズ）が崩れると、教科書的な説明どおりの挙動にならない場合がある点に注意が必要です。</strong></p><p>下図は、(a) 評価回数を揃えた場合の標準PSO対TCPSOの収束曲線と、(b) 原論文設定でのスレーブ/マスター群の収束速度差を可視化したものです。</p><p><img src=/posts/20210107_pso_tcpso/tcpso_convergence_diversity.png alt="TCPSOの実行検証：(a) 評価回数を揃えたRastrigin(10D)でのPSOとTCPSOの収束曲線比較、(b) 原論文設定でのスレーブ群・マスター群の収束速度の違い" width=2100 height=750 loading=lazy decoding=async></p><h2 id=エッジケース注意点>エッジケース・注意点</h2><ul><li><strong>小集団ではTCPSOが標準PSOに劣ることがある</strong>（検証1）。スレーブ群が実質的に探索に寄与しなくなるため、総粒子数を増やすか、スレーブ群の割合を減らす（例: スレーブ:マスター = 1:3 など）調整が必要です。</li><li><strong>速度クリッピングの有無で挙動が大きく変わる</strong>（検証4）。原論文はクリッピングを想定していませんが、実務上は発散防止のためクリッピングを入れることが多く、その場合スレーブ群のdeadbeat的収束が鈍ります。</li><li><strong>高次元・多峰性問題でこそ真価を発揮する</strong>（検証2）。単峰性で低次元の問題では標準PSOで十分なことが多く、TCPSOの複雑さに見合うメリットが得られにくい場合があります。</li><li><strong>サブ群間の情報交換頻度がボトルネックになりうる</strong>。動的マルチスワームPSOに関する研究（後述）では、サブ群間で情報を交換しすぎると全サブ群が同時に早期収束してしまう「頻度のジレンマ」が指摘されています。TCPSOでもスレーブ→マスターへの情報伝達（\(P_G^S\)
 ）が毎ステップ行われる設計になっており、より緩やかな交換スケジュールを試す余地があります。</li><li><strong>原論文が前提とする問題設定（原点探索・広域単峰性）から離れるほど、教科書的な役割分担の説明が崩れやすい</strong>ことは、検証4で見た通りです。実務適用時は必ず自分の問題設定でスレーブ/マスターの多様性推移を可視化し、想定通りの役割分担になっているか確認することを推奨します。</li></ul><h2 id=近年の研究動向2023年以降>近年の研究動向（2023年以降）</h2><p>TCPSOが提案された2013年以降も、複数の部分群（サブスワーム）を協調させることで多様性喪失・早期収束を防ぐという方向性の研究は活発に続いています。</p><ul><li>Li, W., Jing, J., Chen, Y., & Chen, Y. (2023) は、&ldquo;A cooperative particle swarm optimization with difference learning&rdquo;（<em>Applied Soft Computing</em>, 147）で、協調的な差分学習（difference learning）を粒子群最適化に組み込んだCDLPSOを提案し、複数の部分群が互いの探索経験を差分情報として共有することで多様性を維持する手法を報告しています。TCPSOの「スレーブ→マスターへの一方向の情報伝達」に対し、双方向の差分学習を導入している点が異なります。</li><li>Casas-Ordaz, A., Haro, E. H., Beltran, L. A., Alvarez, O., Mousavirad, S. J., Pérez-Cisneros, M., & Oliva, D. (2026) の &ldquo;Particle swarm optimization: A survey of innovations over the last 10 years&rdquo;（<em>Computer Science Review</em>, 60）は、この10年間のPSO派生手法を包括的にレビューしており、協調型・マルチスワーム型の改良が、パラメータ調整型・ハイブリッド型と並ぶ主要な改良方針の一つとして位置づけられ続けていることを確認できます。</li></ul><p>いずれも、本記事で導出した「役割分担（収束担当・多様性担当）をどう設計するか」「サブ群間の情報伝達をどう制御するか」という設計変数が、TCPSO以降も最適化研究の中心的な論点であり続けていることを示しています。</p><h2 id=まとめ>まとめ</h2><ul><li>スレーブ群の速度更新式は慣性項を持たないため<strong>1次の線形漸化式</strong>（式S1）に帰着し、安定条件は \(0 &lt; C_1^S+C_2^S&lt;4\)
 （式S2）。\(C_1^S=C_2^S=1.0\)
 は理論上最速のdeadbeat収束点に一致する</li><li>マスター群は標準PSOと同型の<strong>2次の線形漸化式</strong>（式M1）に帰着し、安定条件は3項の和に拡張された \(0 &lt; C_1^M+C_2^M+C_3^M&lt;4(1+w^M)\)

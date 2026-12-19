@@ -202,7 +202,7 @@ Hz）に対して実際に実行し、数値と図を得たコードです。</p
 </span></span><span class=line><span class=cl>Butterworth         1.484           -27.97       4.848        2.501              11.91        1.0000
 </span></span><span class=line><span class=cl>Chebyshev I         1.000           -38.27       5.697        6.302               9.23        0.8912
 </span></span><span class=line><span class=cl>Elliptic            1.000           -40.88       5.186        7.256              11.00        0.8912
-</span></span></code></pre></div><p><img src=/posts/20260522_filter_design_guide/filter_comparison.png alt="同一次数(N=4)・同一カットオフ(fc=100Hz)のButterworth/Chebyshev I/Elliptic/Besselを、インパルス応答・ボード線図（振幅）・群遅延・ステップ応答の4パネルで比較した図。ChebyshevとEllipticのステップ応答は1.0ではなく0.891付近で水平に張り付き、群遅延はBesselが全帯域でほぼ一定なのに対し他の3種は通過域端でピークを作る"></p><p>数値と図を突き合わせると、「軸 3」の表で述べた特性が定量的に裏付けられます。群遅延変動幅は Bessel が \(0.244\)
+</span></span></code></pre></div><p><img src=/posts/20260522_filter_design_guide/filter_comparison.png alt="同一次数(N=4)・同一カットオフ(fc=100Hz)のButterworth/Chebyshev I/Elliptic/Besselを、インパルス応答・ボード線図（振幅）・群遅延・ステップ応答の4パネルで比較した図。ChebyshevとEllipticのステップ応答は1.0ではなく0.891付近で水平に張り付き、群遅延はBesselが全帯域でほぼ一定なのに対し他の3種は通過域端でピークを作る" width=1800 height=1275 decoding=async></p><p>数値と図を突き合わせると、「軸 3」の表で述べた特性が定量的に裏付けられます。群遅延変動幅は Bessel が \(0.244\)
 ms と圧倒的に小さく（Butterworth の約 1/10、Elliptic の約 1/30）、その結果ステップ応答のオーバーシュートも \(2.18\%\)
 と最小です。一方、Butterworth・Elliptic はほぼ同程度のオーバーシュート（\(11\)
 〜\(12\%\)

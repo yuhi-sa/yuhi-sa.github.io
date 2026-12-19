@@ -14,7 +14,7 @@ December 13, 2026
 <a href=https://yuhi-sa.github.io/posts/20261011_welch_parameters/1/>Welch法の設定ガイド</a>
 、正弦波のピーク振幅を読みたい場合は
 <a href=https://yuhi-sa.github.io/posts/20261011_fft_amplitude_scaling/1/>FFT振幅補正</a>
-を参照してください。</p><p><strong>作例は合成信号であり、実機・実測データではありません。</strong> 64 Hzと192 Hzの正弦波、白色ノイズ、一定のオフセットを加え、結果を検算できるようにしています。</p><p><img src=/posts/20261213_psd_band_rms/band_rms.png alt="合成加速度波形とWelch PSD。40〜90 Hzを着色し、64 Hzの成分を含む帯域のRMSを表示"></p><h2 id=先に固定する単位とrmsの意味>先に固定する単位とRMSの意味</h2><p>片側PSDを \(S_{aa}(f)\)
+を参照してください。</p><p><strong>作例は合成信号であり、実機・実測データではありません。</strong> 64 Hzと192 Hzの正弦波、白色ノイズ、一定のオフセットを加え、結果を検算できるようにしています。</p><p><img src=/posts/20261213_psd_band_rms/band_rms.png alt="合成加速度波形とWelch PSD。40〜90 Hzを着色し、64 Hzの成分を含む帯域のRMSを表示" width=1440 height=960 decoding=async></p><h2 id=先に固定する単位とrmsの意味>先に固定する単位とRMSの意味</h2><p>片側PSDを \(S_{aa}(f)\)
 とすると、帯域 \([f_L,f_H]\)
 の平均二乗値とRMSは</p>\[
 P_B=\int_{f_L}^{f_H}S_{aa}(f)\,df,

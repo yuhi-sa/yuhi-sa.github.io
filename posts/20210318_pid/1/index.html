@@ -34,7 +34,7 @@ u(t) = K_P e(t) + K_I \int_0^t e(\tau)d\tau + K_D \frac{de(t)}{dt}
 : 微分ゲイン。</li><li><strong>特徴</strong>: 微分項は、偏差の変化率（未来の偏差の傾向）を予測して操作量に反映させます。これにより、偏差の急激な変化に対して素早く反応し、オーバーシュートやハンチングを抑制し、応答の遅れを改善する効果があります。一方で、微分項は目標値の急変時に大きなスパイクを生んだり（微分キック）、測定ノイズを増幅したりする副作用も持ちます。これらは後述の「
 <a href=#pid%e3%81%ae3%e3%81%a4%e3%81%ae%e8%90%bd%e3%81%a8%e3%81%97%e7%a9%b4%e5%b0%8e%e5%87%ba%e3%81%a8%e6%95%b0%e5%80%a4%e6%a4%9c%e8%a8%bc>PIDの3つの落とし穴：導出と数値検証</a>
 」で扱います。</li></ul><p>PID制御は、偏差の「現在（P項）」、「過去（I項）」、「未来（D項）」に基づいて制御を行うことで、安定性、目標値への追従性、即応性をバランス良く満たす制御系を構成できます。PID制御を適切に機能させるためには、\(K_P, K_I, K_D\)
-の3つのパラメータを適切に調整する（チューニング）ことが非常に重要です。</p><p><img src=/posts/20210318_pid/PID.png alt=ブロック線図></p><h2 id=閉ループ伝達関数の導出>閉ループ伝達関数の導出</h2><p>PID制御の定常偏差や安定性を厳密に議論するために、まず閉ループ伝達関数を導出します。図のブロック線図が表すのは、制御対象（プラント）\(G(s)\)
+の3つのパラメータを適切に調整する（チューニング）ことが非常に重要です。</p><p><img src=/posts/20210318_pid/PID.png alt=ブロック線図 width=2034 height=422 decoding=async></p><h2 id=閉ループ伝達関数の導出>閉ループ伝達関数の導出</h2><p>PID制御の定常偏差や安定性を厳密に議論するために、まず閉ループ伝達関数を導出します。図のブロック線図が表すのは、制御対象（プラント）\(G(s)\)
 に対する<strong>単一フィードバックループ</strong>（unity feedback）です。目標値を \(R(s)\)
 、出力を \(Y(s)\)
 、偏差を \(E(s)\)
@@ -304,7 +304,7 @@ e(t) & (\text{それ以外})
 </span></span><span class=line><span class=cl>          <span class=sa>f</span><span class=s2>&#34;peak_integral=</span><span class=si>{</span><span class=n>np</span><span class=o>.</span><span class=n>max</span><span class=p>(</span><span class=n>integral</span><span class=p>)</span><span class=si>:</span><span class=s2>.4f</span><span class=si>}</span><span class=s2>&#34;</span><span class=p>)</span>
 </span></span></code></pre></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-fallback data-lang=fallback><span class=line><span class=cl>No anti-windup: overshoot=14.46%, settle_t=8.04s, peak_integral=0.7217
 </span></span><span class=line><span class=cl>Conditional integration: overshoot=4.79%, settle_t=3.67s, peak_integral=0.3377
-</span></span></code></pre></div><table><thead><tr><th>手法</th><th>オーバーシュート</th><th>整定時間（2%以内）</th><th>積分状態のピーク値</th></tr></thead><tbody><tr><td>アンチワインドアップなし</td><td>14.46%</td><td>8.04 s</td><td>0.7217</td></tr><tr><td>条件付き積分</td><td>4.79%</td><td>3.67 s</td><td>0.3377</td></tr></tbody></table><p><img src=/posts/20210318_pid/windup_conditional_integration.png alt=積分ワインドアップと条件付き積分の効果比較></p><p>条件付き積分により、積分状態のピーク値が約53%減少し、オーバーシュートも14.46%から4.79%へ、整定時間も8.04秒から3.67秒へと大幅に改善しています。back-calculation法・clamping法との比較や、より一般的な離散実装の詳細は
+</span></span></code></pre></div><table><thead><tr><th>手法</th><th>オーバーシュート</th><th>整定時間（2%以内）</th><th>積分状態のピーク値</th></tr></thead><tbody><tr><td>アンチワインドアップなし</td><td>14.46%</td><td>8.04 s</td><td>0.7217</td></tr><tr><td>条件付き積分</td><td>4.79%</td><td>3.67 s</td><td>0.3377</td></tr></tbody></table><p><img src=/posts/20210318_pid/windup_conditional_integration.png alt=積分ワインドアップと条件付き積分の効果比較 width=1200 height=975 loading=lazy decoding=async></p><p>条件付き積分により、積分状態のピーク値が約53%減少し、オーバーシュートも14.46%から4.79%へ、整定時間も8.04秒から3.67秒へと大幅に改善しています。back-calculation法・clamping法との比較や、より一般的な離散実装の詳細は
 <a href=https://yuhi-sa.github.io/posts/20260225_pid_impl/1/>PID制御のPython実装</a>
 の該当節で導出しています。</p><h3 id=微分キックderivative-kick>微分キック（Derivative Kick）</h3><p>微分項 \(K_D \, de(t)/dt\)
 は偏差 \(e(t)=r(t)-y(t)\)
@@ -395,7 +395,7 @@ sで \(0 \to 1\)
 </span></span><span class=line><span class=cl>          <span class=sa>f</span><span class=s2>&#34;u just after step=</span><span class=si>{</span><span class=n>u_hist</span><span class=p>[</span><span class=n>idx_step</span><span class=p>]</span><span class=si>:</span><span class=s2>.4f</span><span class=si>}</span><span class=s2>, jump=</span><span class=si>{</span><span class=n>jump</span><span class=si>:</span><span class=s2>.4f</span><span class=si>}</span><span class=s2>&#34;</span><span class=p>)</span>
 </span></span></code></pre></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-fallback data-lang=fallback><span class=line><span class=cl>Derivative-on-error: u just before step=0.0000, u just after step=62.5120, jump=62.5120
 </span></span><span class=line><span class=cl>Derivative-on-measurement: u just before step=0.0000, u just after step=2.5120, jump=2.5120
-</span></span></code></pre></div><table><thead><tr><th>方式</th><th>ステップ直前の \(u\)</th><th>ステップ直後の \(u\)</th><th>変化量</th></tr></thead><tbody><tr><td>derivative-on-error（通常）</td><td>0.0000</td><td>62.5120</td><td>+62.512</td></tr><tr><td>derivative-on-measurement</td><td>0.0000</td><td>2.5120</td><td>+2.512</td></tr></tbody></table><p><img src=/posts/20210318_pid/derivative_kick_comparison.png alt="微分キックの比較（derivative-on-error vs. derivative-on-measurement）"></p><p>通常の微分項では目標値ステップの瞬間に操作量が約62.5まで跳ね上がる激しいキックが発生しますが、微分先行型ではおよそ2.51（比例項の変化分 \(K_P \Delta r = 2.5\)
+</span></span></code></pre></div><table><thead><tr><th>方式</th><th>ステップ直前の \(u\)</th><th>ステップ直後の \(u\)</th><th>変化量</th></tr></thead><tbody><tr><td>derivative-on-error（通常）</td><td>0.0000</td><td>62.5120</td><td>+62.512</td></tr><tr><td>derivative-on-measurement</td><td>0.0000</td><td>2.5120</td><td>+2.512</td></tr></tbody></table><p><img src=/posts/20210318_pid/derivative_kick_comparison.png alt="微分キックの比較（derivative-on-error vs. derivative-on-measurement）" width=1425 height=630 loading=lazy decoding=async></p><p>通常の微分項では目標値ステップの瞬間に操作量が約62.5まで跳ね上がる激しいキックが発生しますが、微分先行型ではおよそ2.51（比例項の変化分 \(K_P \Delta r = 2.5\)
 にほぼ一致）に収まっています。図のズームパネルでは、微分キック後にリンギング（振動的な減衰）が続く様子も確認できます。実際のアクチュエータでこの種のスパイクが発生すると機械的な衝撃や飽和を招くため、微分先行型は実務上ほぼ標準的な実装です。</p><h3 id=微分項のノイズ増幅>微分項のノイズ増幅</h3><p>微分項は周波数領域で見ると \(D(j\omega) = K_D \cdot j\omega\)
 という利得を持ち、その大きさ \(\lvert D(j\omega) \rvert = K_D \omega\)
 は角周波数 \(\omega\)
@@ -482,7 +482,7 @@ s）における操作量の変動を比較します。</p><div class=highlight>
 </span></span><span class=line><span class=cl>N=8: std(u)=0.1476, ptp(u)=0.9491, amplification_factor=0.054
 </span></span><span class=line><span class=cl>N=1.5 (stronger filter): std(u)=0.0681, ptp(u)=0.4360, amplification_factor=0.025
 </span></span></code></pre></div><table><thead><tr><th>フィルタ設定</th><th>操作量の標準偏差</th><th>操作量のPeak-to-Peak</th><th>フィルタなし比</th></tr></thead><tbody><tr><td>フィルタなし</td><td>2.7418</td><td>19.1303</td><td>1.000</td></tr><tr><td>\(N=8\)</td><td>0.1476</td><td>0.9491</td><td>0.054</td></tr><tr><td>\(N=1.5\)
-（強フィルタ）</td><td>0.0681</td><td>0.4360</td><td>0.025</td></tr></tbody></table><p><img src=/posts/20210318_pid/noise_filtered_derivative.png alt=微分項のノイズ増幅とフィルタリングの効果></p><p>フィルタなしでは操作量の標準偏差が2.74まで増幅されていますが、\(N=8\)
+（強フィルタ）</td><td>0.0681</td><td>0.4360</td><td>0.025</td></tr></tbody></table><p><img src=/posts/20210318_pid/noise_filtered_derivative.png alt=微分項のノイズ増幅とフィルタリングの効果 width=1275 height=975 loading=lazy decoding=async></p><p>フィルタなしでは操作量の標準偏差が2.74まで増幅されていますが、\(N=8\)
 のフィルタで約18.6分の1（0.148）に、\(N=1.5\)
 まで強めると約40分の1（0.068）まで低減できています。フィルタの時定数 \(\tau_f=1/N\)
 をプラントの応答速度に対して大きくしすぎると位相遅れが無視できなくなり安定余裕を損なうため、\(N\)

@@ -287,7 +287,7 @@ y = \mathcal{F}^{-1}\{ \mathcal{F}\{x\} \cdot \mathcal{F}\{h\} \} \tag{10}
 </span></span><span class=line><span class=cl>max diff, padded    : 1.7763568394002505e-15
 </span></span></code></pre></div><p>ゼロパディングなし（<code>n_fft=8</code>）では、線形畳み込みの末尾3サンプル（インデックス8, 9, 10の値 21, 15, 8）が先頭3サンプル（インデックス0, 1, 2）に折り返して加算されており（例えば <code>22 = 1 + 21</code>、<code>18 = 3 + 15</code>、<code>14 = 6 + 8</code>）、最大誤差は21.0にも達します。一方、\(N_{\text{fft}}=16 \ge L=11\)
 を満たすようゼロパディングすると、巡回畳み込みは浮動小数点誤差レベル（\(\sim 10^{-15}\)
-）で線形畳み込みと一致します。この結果を図示すると次のようになります。</p><p><img src=/posts/20260502_convolution_correlation/circular_convolution_aliasing.png alt=線形畳み込みと巡回畳み込みの比較。左：ゼロパディングなし（FFT長8）では末尾3サンプルが先頭に折り返してエイリアシングが生じる。右：十分な長さ（FFT長16）にゼロパディングすると巡回畳み込みは線形畳み込みと完全に一致する></p><h3 id=相関とマッチドフィルタの数値実験>相関とマッチドフィルタの数値実験</h3><p>式\((6)\)
+）で線形畳み込みと一致します。この結果を図示すると次のようになります。</p><p><img src=/posts/20260502_convolution_correlation/circular_convolution_aliasing.png alt=線形畳み込みと巡回畳み込みの比較。左：ゼロパディングなし（FFT長8）では末尾3サンプルが先頭に折り返してエイリアシングが生じる。右：十分な長さ（FFT長16）にゼロパディングすると巡回畳み込みは線形畳み込みと完全に一致する width=1634 height=648 decoding=async></p><h3 id=相関とマッチドフィルタの数値実験>相関とマッチドフィルタの数値実験</h3><p>式\((6)\)
 の結論——「未知の到来時刻の既知波形を検出する最適フィルタはテンプレートとの相関」——を、雑音に埋もれたパルスの検出で確認します。</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>numpy</span> <span class=k>as</span> <span class=nn>np</span>
 </span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>scipy.signal</span> <span class=kn>import</span> <span class=n>correlate</span>
 </span></span><span class=line><span class=cl>

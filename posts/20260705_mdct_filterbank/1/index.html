@@ -212,7 +212,7 @@ h_k[n] = w[n] \cos\left(\frac{\pi}{M}\left(n + \frac{1}{2} + \frac{M}{2}\right)\
 </span></span><span class=line><span class=cl><span class=nb>print</span><span class=p>(</span><span class=sa>f</span><span class=s2>&#34;OLA後の完全再構成誤差: </span><span class=si>{</span><span class=n>e_recon</span><span class=si>:</span><span class=s2>.2e</span><span class=si>}</span><span class=s2>&#34;</span><span class=p>)</span>
 </span></span></code></pre></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-fallback data-lang=fallback><span class=line><span class=cl>単独フレーム（OLAなし）のエイリアシング誤差: 0.7346
 </span></span><span class=line><span class=cl>OLA後の完全再構成誤差: 3.71e-14
-</span></span></code></pre></div><p><img src=/posts/20260705_mdct_filterbank/mdct_tdac_reconstruction.png alt=フレーム3をオーバーラップ加算なしで単独復元すると原信号から大きく外れる（赤破線）が、隣接フレームとのOLA後は原信号（グレー太線）にほぼ完全に重なる（青線）。下段は全区間のOLA後誤差を対数スケールで示したもので、信号内部では常に10^-15オーダーに収まり、両端M点だけOLA相手がないため誤差が大きい></p><p>図から分かるように、フレーム 3 を単独で IMDCT 復元すると（赤破線）、オーバーラップ区間の後半に向かうにつれて原信号（グレー太線）から大きく外れていきます——これが式 \((3)\)
+</span></span></code></pre></div><p><img src=/posts/20260705_mdct_filterbank/mdct_tdac_reconstruction.png alt=フレーム3をオーバーラップ加算なしで単独復元すると原信号から大きく外れる（赤破線）が、隣接フレームとのOLA後は原信号（グレー太線）にほぼ完全に重なる（青線）。下段は全区間のOLA後誤差を対数スケールで示したもので、信号内部では常に10^-15オーダーに収まり、両端M点だけOLA相手がないため誤差が大きい width=1350 height=1050 decoding=async></p><p>図から分かるように、フレーム 3 を単独で IMDCT 復元すると（赤破線）、オーバーラップ区間の後半に向かうにつれて原信号（グレー太線）から大きく外れていきます——これが式 \((3)\)
 の時間領域エイリアシングそのものです。一方、隣接フレームとの OLA を行った復元（青線）は原信号にほぼ完全に重なります。数値で見ると、オーバーラップ区間の誤差は単独復元では最大 \(0.7346\)
 （信号振幅とほぼ同オーダー）ありましたが、OLA 後は \(3.71 \times 10^{-14}\)
 まで低下しました。比にして約 \(2 \times 10^{13}\)

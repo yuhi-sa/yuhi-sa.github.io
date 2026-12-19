@@ -49,7 +49,7 @@ E: \; y^2 = x^3 + ax + b \quad (a, b \in K) \tag{1}
 （\(-P\)
 は \(P\)
 の \(x\)
-軸対称点）。</li></ul><p><img src=/posts/20260702_elliptic_curve_cryptography/point_addition_geometry.png alt="楕円曲線 y^2 = x^3 - 3x + 5（実数体上、幾何学的直感を得るための図）における点加算と2倍算の図解。(a) 加算 P+Q は、相異なる2点 P, Q を通る弦が曲線と交わる第3点 R を x 軸で反転して求める。(b) 2倍算 2P は、P における接線が曲線と交わる点を x 軸で反転して求める。実際の暗号では有限体 F_p 上で同じ代数公式を使うが、幾何学的な絵は描けないため、この図は実数体上のイメージを借りている。"></p><p>上図は実数体 \(\mathbb{R}\)
+軸対称点）。</li></ul><p><img src=/posts/20260702_elliptic_curve_cryptography/point_addition_geometry.png alt="楕円曲線 y^2 = x^3 - 3x + 5（実数体上、幾何学的直感を得るための図）における点加算と2倍算の図解。(a) 加算 P+Q は、相異なる2点 P, Q を通る弦が曲線と交わる第3点 R を x 軸で反転して求める。(b) 2倍算 2P は、P における接線が曲線と交わる点を x 軸で反転して求める。実際の暗号では有限体 F_p 上で同じ代数公式を使うが、幾何学的な絵は描けないため、この図は実数体上のイメージを借りている。" width=1823 height=880 decoding=async></p><p>上図は実数体 \(\mathbb{R}\)
 上の曲線で弦と接線の方法を可視化したものです（暗号で使う \(\mathbb{F}_p\)
 は「点の散らばった有限集合」なので直接は描けませんが、代数的な公式 (4), (5) はそのまま流用できます）。パネル (a) は 2 点 \(P, Q\)
 を通る弦が曲線ともう 1 点 \(R\)
@@ -100,7 +100,7 @@ Q = kG \quad \text{から} \quad k \text{ を求める問題} \tag{7}
 <a href=https://yuhi-sa.github.io/posts/20260614_diffie_hellman/1/>DH</a>
 鍵長</th><th>ECC 鍵長</th><th>備考</th></tr></thead><tbody><tr><td>80 bit</td><td>1024 bit</td><td>160 bit</td><td>非推奨 (過去の水準)</td></tr><tr><td>112 bit</td><td>2048 bit</td><td>224 bit</td><td>現行最低ライン</td></tr><tr><td><strong>128 bit</strong></td><td><strong>3072 bit</strong></td><td><strong>256 bit</strong></td><td><strong>現代の標準 (P-256 等)</strong></td></tr><tr><td>192 bit</td><td>7680 bit</td><td>384 bit</td><td>P-384</td></tr><tr><td>256 bit</td><td>15360 bit</td><td>512 bit</td><td>長期・高機密用途</td></tr></tbody></table><p><strong>256 bit の ECC 鍵が 3072 bit の RSA 鍵に相当</strong>します。鍵長比は安全性を上げるほど開いていき、128 bit 強度で 12 倍、256 bit 強度では 30 倍です。署名サイズ・ハンドシェイク帯域・組み込み機器のメモリで ECC が圧倒的に有利な理由がここにあります。ただし RSA / DH と同様、<strong>Shor のアルゴリズムを実行できる量子計算機には ECDLP も破られる</strong>ため、耐量子暗号 (PQC) への移行が並行して進んでいます（
 <a href=https://yuhi-sa.github.io/posts/20260614_cryptography_roadmap/1/>暗号技術ロードマップ</a>
-参照）。</p><p><img src=/posts/20260702_elliptic_curve_cryptography/ecc_key_length_comparison.png alt="等価安全性における鍵長比較の棒グラフ（対数軸）。横軸は対称鍵強度 80/112/128/192/256 bit、縦軸は鍵長（bit）。RSA/DH（青）とECC（緑）を並べて表示し、比率を上部に×6、×9、×12、×20、×30と注記。安全性を上げるほどRSA/DHの鍵長がECCより急速に伸びることを示す。"></p><p>図から一目瞭然なのは、<strong>鍵長比が安全性レベルを上げるほど加速度的に開いていく</strong>という事実です。これは 2 つの攻撃アルゴリズムの計算量オーダーの違いに由来します。</p><ul><li><strong>ECDLP（Pollard&rsquo;s rho）</strong>: \(O(\sqrt{n})\)
+参照）。</p><p><img src=/posts/20260702_elliptic_curve_cryptography/ecc_key_length_comparison.png alt="等価安全性における鍵長比較の棒グラフ（対数軸）。横軸は対称鍵強度 80/112/128/192/256 bit、縦軸は鍵長（bit）。RSA/DH（青）とECC（緑）を並べて表示し、比率を上部に×6、×9、×12、×20、×30と注記。安全性を上げるほどRSA/DHの鍵長がECCより急速に伸びることを示す。" width=1503 height=880 loading=lazy decoding=async></p><p>図から一目瞭然なのは、<strong>鍵長比が安全性レベルを上げるほど加速度的に開いていく</strong>という事実です。これは 2 つの攻撃アルゴリズムの計算量オーダーの違いに由来します。</p><ul><li><strong>ECDLP（Pollard&rsquo;s rho）</strong>: \(O(\sqrt{n})\)
 の完全指数時間。\(\kappa\)
 bit の対称鍵強度を得るには、位数 \(n \approx 2^{2\kappa}\)
 すなわち鍵長 \(\approx 2\kappa\)

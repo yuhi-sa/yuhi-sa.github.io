@@ -260,7 +260,7 @@ July 16, 2026
 </span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl>ReLU:     layer0=6.106e-02  layer1=5.718e-02  layer2=5.403e-02  ...  layer9=6.160e-02
 </span></span><span class=line><span class=cl>          ratio (layer0 / layer9) = 9.912e-01
-</span></span></code></pre></div><p><img src=/posts/20210215_NN/vanishing_gradient.png alt=10層MLPにおける層ごとの重み勾配ノルム（対数スケール）。シグモイドは入力に近い層ほど勾配が指数的に減衰し層0と層9で6桁の差が生じる一方、ReLUは全層でほぼ一定のノルムを保つ></p><p>シグモイドでは、出力に最も近い層9の勾配ノルムが \(0.73\)
+</span></span></code></pre></div><p><img src=/posts/20210215_NN/vanishing_gradient.png alt=10層MLPにおける層ごとの重み勾配ノルム（対数スケール）。シグモイドは入力に近い層ほど勾配が指数的に減衰し層0と層9で6桁の差が生じる一方、ReLUは全層でほぼ一定のノルムを保つ width=1125 height=750 decoding=async></p><p>シグモイドでは、出力に最も近い層9の勾配ノルムが \(0.73\)
 であるのに対し、入力に最も近い層0では \(1.3\times 10^{-6}\)
 と、<strong>実に約57万分の1（比で \(1.7\times10^{-6}\)
 ）まで減衰</strong>しています。これは式(17)で予想した「各層で \(\sigma'\le 0.25\)

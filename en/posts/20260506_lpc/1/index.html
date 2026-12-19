@@ -263,7 +263,7 @@ curves (the vowel synthesis mirrors <code>synth_vowel</code> from the next secti
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>tight_layout</span><span class=p>()</span>
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>savefig</span><span class=p>(</span><span class=s2>&#34;lpc_order_selection.png&#34;</span><span class=p>,</span> <span class=n>dpi</span><span class=o>=</span><span class=mi>150</span><span class=p>,</span> <span class=n>bbox_inches</span><span class=o>=</span><span class=s2>&#34;tight&#34;</span><span class=p>)</span>
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>show</span><span class=p>()</span>
-</span></span></code></pre></div><p><img src=/posts/20260506_lpc/lpc_order_selection.png alt="Residual power vs. model order for the AR(4) signal and the synthetic vowel"></p><p>The left panel (AR(4) signal) flattens almost completely past \(p=4\)
+</span></span></code></pre></div><p><img src=/posts/20260506_lpc/lpc_order_selection.png alt="Residual power vs. model order for the AR(4) signal and the synthetic vowel" width=1650 height=675 decoding=async></p><p>The left panel (AR(4) signal) flattens almost completely past \(p=4\)
 ; the right panel (synthetic vowel) likewise flattens near the \(p=12\)
 used in practice. Pushing the order higher barely reduces \(E_p\)
 further, while the risk of overfitting (tracking glottal harmonics) keeps growing — so this &ldquo;elbow&rdquo; location is a practical guide for choosing the model order.</p><h3 id=lpc-spectral-envelope>LPC Spectral Envelope</h3><p>A canonical LPC visualization overlays the magnitude response of the all-pole filter \(H(z) = 1/A(z)\)
@@ -329,7 +329,7 @@ further, while the risk of overfitting (tracking glottal harmonics) keeps growin
 </span></span></code></pre></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>Estimated LPC coefficients (p=12): [-1.7831  0.9418  0.4716 -0.2637 -0.4911  0.2977  0.022   0.1982 -0.252
 </span></span><span class=line><span class=cl> -0.1395  0.2205 -0.0617]
 </span></span><span class=line><span class=cl>Residual power E: 0.4598260612610578
-</span></span></code></pre></div><p><img src=/posts/20260506_lpc/lpc_spectral_envelope.png alt="LPC spectral envelope overlaid on the raw log spectrum of a synthetic vowel, showing formants F1 and F2"></p><p>The figure shows the finely-ripple raw spectrum (blue, glottal harmonics at regular spacing) against the LPC spectrum (red, \(p=12\)
+</span></span></code></pre></div><p><img src=/posts/20260506_lpc/lpc_spectral_envelope.png alt="LPC spectral envelope overlaid on the raw log spectrum of a synthetic vowel, showing formants F1 and F2" width=1650 height=750 loading=lazy decoding=async></p><p>The figure shows the finely-ripple raw spectrum (blue, glottal harmonics at regular spacing) against the LPC spectrum (red, \(p=12\)
 ), which smoothly traces only two resonance peaks (F1 \(\approx 820\)
 Hz, F2 \(\approx 1198\)
 Hz — computed exactly in the next section). The glottal harmonic ripple is entirely ignored, leaving only the low-order envelope structure corresponding to vocal-tract resonances.</p><h3 id=formant-estimation>Formant Estimation</h3><p>Formants correspond to the roots (poles) of \(A(z)\)

@@ -138,7 +138,7 @@ p_i \mid \mathcal{D} \sim \text{Beta}(\alpha_i, \beta_i), \qquad \alpha_i = 1 + 
 に近い挙動）ことが伺えます。一方ε-greedyは0.0395から0.0259と1.5倍程度しか縮小せず、固定の探索率 \(\varepsilon\)
 による一定確率のランダム探索が終盤まで続くため、傾きが完全にはゼロに近づきません。このデータからだけでは真に線形かどうかは断定できませんが、傾きの減少がトンプソンサンプリングよりはるかに緩やかであることは明確です。</p><p>なお本実験の<strong>UCB1がε-greedyより悪化している</strong>点は一見意外に見えますが、原因は腕同士の成功確率の差（ギャップ）が最大でも0.05刻みと小さいことにあります。UCB1の信頼区間ボーナス \(\sqrt{2\ln t/n_i(t)}\)
 は理論保証のために全腕に対して十分保守的に設計されており、ギャップが小さい設定では「まだ十分自信が持てない」と判断して次善の腕への引き直しを続けやすく、5000ステップ程度では収束しきりません。ギャップが大きい設定（例えば \(p_i\)
-の差を0.2刻みにする）ではUCB1の性能は大きく改善します。</p><p><img src=/posts/20260729_thompson_sampling/bandit_regret_comparison.png alt=累積リグレットの比較（ε-greedy・UCB1・トンプソンサンプリング）。トンプソンサンプリングが最も低い累積リグレットで推移し、UCB1が本実験の設定では最も悪化している></p><h2 id=beta事後分布の収束過程>Beta事後分布の収束過程</h2><p>トンプソンサンプリングの核心である「事後分布の更新」を可視化します。真の成功確率 \(p=0.35\)
+の差を0.2刻みにする）ではUCB1の性能は大きく改善します。</p><p><img src=/posts/20260729_thompson_sampling/bandit_regret_comparison.png alt=累積リグレットの比較（ε-greedy・UCB1・トンプソンサンプリング）。トンプソンサンプリングが最も低い累積リグレットで推移し、UCB1が本実験の設定では最も悪化している width=1350 height=825 decoding=async></p><h2 id=beta事後分布の収束過程>Beta事後分布の収束過程</h2><p>トンプソンサンプリングの核心である「事後分布の更新」を可視化します。真の成功確率 \(p=0.35\)
 の腕を固定して繰り返し引き、試行回数 \(n \in \{0, 1, 5, 20, 100, 500\}\)
 の各時点でのBeta事後分布 \(\text{Beta}(1+s, 1+f)\)
 をプロットしました（<code>seed=20260729</code>）。</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>from</span> <span class=nn>scipy.stats</span> <span class=kn>import</span> <span class=n>beta</span> <span class=k>as</span> <span class=n>beta_dist</span>
@@ -160,7 +160,7 @@ p_i \mid \mathcal{D} \sim \text{Beta}(\alpha_i, \beta_i), \qquad \alpha_i = 1 + 
 </span></span><span class=line><span class=cl>n=  20  successes=   7  Beta(8,14)  mean=0.3636  std=0.1003
 </span></span><span class=line><span class=cl>n= 100  successes=  35  Beta(36,66)  mean=0.3529  std=0.0471
 </span></span><span class=line><span class=cl>n= 500  successes= 188  Beta(189,313)  mean=0.3765  std=0.0216
-</span></span></code></pre></div><p><img src=/posts/20260729_thompson_sampling/beta_posterior_evolution.png alt="Beta事後分布の収束過程（真の p=0.35）。試行回数nが増えるほど分布が真値の周りに鋭く集中していく"></p><p>\(n=0\)
+</span></span></code></pre></div><p><img src=/posts/20260729_thompson_sampling/beta_posterior_evolution.png alt="Beta事後分布の収束過程（真の p=0.35）。試行回数nが増えるほど分布が真値の周りに鋭く集中していく" width=1200 height=750 loading=lazy decoding=async></p><p>\(n=0\)
 （一様事前分布）では標準偏差0.289と非常に広い分布ですが、\(n=20\)
 で標準偏差0.100、\(n=500\)
 で標準偏差0.022まで収縮し、事後平均も真値0.35の近くに収束しています（\(n=20\)
@@ -214,7 +214,7 @@ f_{\text{sample}} \sim \mathcal{N}(\boldsymbol{\mu}(X_{\text{cand}}), \boldsymbo
 </span></span></code></pre></div><p>真の大域最小値は \(f(\mathbf{x}^*) = -1.038189\)
 （
 <a href=https://yuhi-sa.github.io/posts/20260223_bayesian_optimization/1/>ベイズ最適化</a>
-参照）なので、この1条件ではEIのregretが0.0172、GP-TSのregretが0.0388と、<strong>EIの方が真の最適値に近い解を得ました</strong>。</p><p><img src=/posts/20260729_thompson_sampling/gp_ts_vs_ei.png alt="GP-Thompson Samplingの仕組み（上：GP事後分布と3つのサンプリング関数、観測点）と、EI・GP-TSの収束比較（下：best-so-far値の推移、同一seed・同一初期点）"></p><p>上図の上段は、8個の観測点を持つGP事後分布から3本の関数をサンプリングした様子です。観測点付近（不確実性が低い領域）では3本のサンプルがGP平均に近い値に収束する一方、観測がまばらな領域（\(x\in[-0.5, 1]\)
+参照）なので、この1条件ではEIのregretが0.0172、GP-TSのregretが0.0388と、<strong>EIの方が真の最適値に近い解を得ました</strong>。</p><p><img src=/posts/20260729_thompson_sampling/gp_ts_vs_ei.png alt="GP-Thompson Samplingの仕組み（上：GP事後分布と3つのサンプリング関数、観測点）と、EI・GP-TSの収束比較（下：best-so-far値の推移、同一seed・同一初期点）" width=1500 height=1350 loading=lazy decoding=async></p><p>上図の上段は、8個の観測点を持つGP事後分布から3本の関数をサンプリングした様子です。観測点付近（不確実性が低い領域）では3本のサンプルがGP平均に近い値に収束する一方、観測がまばらな領域（\(x\in[-0.5, 1]\)
 付近）ではサンプルごとに大きくばらついています。<strong>この「不確実性が高い領域でサンプル値が大きく散らばる」という性質が、GP-TSの探索メカニズムそのもの</strong>です。下段は、同一の初期点からEIとGP-TSがどう収束するかを示しており、この1回の実行ではGP-TSが評価8回目・10回目で改善を続けEIより早く \(f\approx-0.999\)
 に到達しているものの、最終的にはEIが評価12回目でより深い最小値 \(-1.0210\)
 を発見しています。</p><h3 id=複数シードでの追加検証>複数シードでの追加検証</h3><p>単一シードの結果だけから「EIの方が優れている」と結論づけるのは早計です（

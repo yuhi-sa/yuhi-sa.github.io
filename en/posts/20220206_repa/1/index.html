@@ -26,7 +26,7 @@ and \(\sigma\)
 (which are typically outputs of a neural network) to be differentiable. The randomness is encapsulated in \(\epsilon\)
 , and gradients can be backpropagated through \(\mu\)
 and \(\sigma\)
-.</p><p><img src=/posts/20220206_repa/repara.png alt="Concept Diagram"></p><h2 id=why-reparameterization-is-necessary-the-gradient-of-expectation-problem>Why Reparameterization Is Necessary: The Gradient-of-Expectation Problem</h2><p>In VAE training, we use samples \(z\)
+.</p><p><img src=/posts/20220206_repa/repara.png alt="Concept Diagram" width=1740 height=738 decoding=async></p><h2 id=why-reparameterization-is-necessary-the-gradient-of-expectation-problem>Why Reparameterization Is Necessary: The Gradient-of-Expectation Problem</h2><p>In VAE training, we use samples \(z\)
 drawn from a distribution \(q_\phi(z)\)
 that depends on the encoder parameters \(\phi\)
 to maximize an objective (part of the ELBO)</p>\[
@@ -134,7 +134,7 @@ grows (\(\mu=1,\sigma=1\)
 , 20,000 Monte Carlo trials per setting):</p><table><thead><tr><th style=text-align:right>\(N\)</th><th style=text-align:right>REINFORCE var.</th><th style=text-align:right>Reparam var.</th><th style=text-align:right>Ratio</th></tr></thead><tbody><tr><td style=text-align:right>1</td><td style=text-align:right>31.640</td><td style=text-align:right>4.005</td><td style=text-align:right>7.90</td></tr><tr><td style=text-align:right>10</td><td style=text-align:right>3.043</td><td style=text-align:right>0.397</td><td style=text-align:right>7.66</td></tr><tr><td style=text-align:right>100</td><td style=text-align:right>0.304</td><td style=text-align:right>0.0395</td><td style=text-align:right>7.69</td></tr><tr><td style=text-align:right>1000</td><td style=text-align:right>0.0303</td><td style=text-align:right>0.00398</td><td style=text-align:right>7.63</td></tr></tbody></table><p>Both estimators&rsquo; variance shrinks as \(1/N\)
 (a consequence of the central limit theorem), and both converge unbiasedly to the true gradient \(2\mu=2.0\)
 , but REINFORCE remains roughly 7.5x noisier at every sample size — the ratio is essentially constant. Sweeping \(N\)
-from 1 to 2000 on a log scale confirms this: the two curves decay in parallel.</p><p><img src=/posts/20220206_repa/variance_comparison.png alt="Variance comparison between the REINFORCE and reparameterization estimators"></p><p>This variance gap tends to worsen with dimensionality \(d\)
+from 1 to 2000 on a log scale confirms this: the two curves decay in parallel.</p><p><img src=/posts/20220206_repa/variance_comparison.png alt="Variance comparison between the REINFORCE and reparameterization estimators" width=1500 height=1040 loading=lazy decoding=async></p><p>This variance gap tends to worsen with dimensionality \(d\)
 (REINFORCE&rsquo;s variance generally scales unfavorably with the number of dimensions), which is the practical reason the reparameterization trick is the default choice for training deep generative models whenever it is applicable. Conversely, when \(z\)
 is discrete and cannot be reparameterized, one must fall back on REINFORCE combined with variance-reduction techniques such as baseline subtraction (the same idea used by the
 <a href=https://yuhi-sa.github.io/en/posts/20210319_rl/6/>advantage function in Actor-Critic</a>

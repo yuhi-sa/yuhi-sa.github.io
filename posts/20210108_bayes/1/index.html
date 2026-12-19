@@ -207,7 +207,7 @@ p(y_* \mid x_*, y) = \mathcal{N}\left(y_* \;\middle|\; m_N^T\phi_*,\;\; \sigma_N
 を使うと係数が最大 \(1.6\)
 もずれることが実測で確認できました。これは3節冒頭の注意で述べた「分子分母の取り違え」がいかに結果に影響するかを裏付けています。</p><p>下図は \(m_N\)
 （青）と <code>Ridge</code> の係数（赤）を10個の多項式係数ごとに並べたものです。棒がほぼ完全に重なっており、最大差はタイトルにある通り \(2.7\times10^{-15}\)
-です。</p><p><img src=/posts/20210108_bayes/fig9.png alt="MAP推定の事後平均とsklearn Ridgeの係数比較（最大差2.7e-15）"></p><h3 id=c-過学習と予測不確実性の収縮n8-と-n100>(c) 過学習と予測不確実性の収縮：N=8 と N=100</h3><p>4.3節で「予測分散はデータが増えるほど縮小する」と述べました。これを \(N=8\)
+です。</p><p><img src=/posts/20210108_bayes/fig9.png alt="MAP推定の事後平均とsklearn Ridgeの係数比較（最大差2.7e-15）" width=910 height=585 decoding=async></p><h3 id=c-過学習と予測不確実性の収縮n8-と-n100>(c) 過学習と予測不確実性の収縮：N=8 と N=100</h3><p>4.3節で「予測分散はデータが増えるほど縮小する」と述べました。これを \(N=8\)
 （少数データ、過学習しやすい設定）と \(N=100\)
 （多数データ）で定量的に比較します。ノイズは \(\sigma=0.2\)
 （\(\beta=1/\sigma^2=25\)
@@ -252,20 +252,20 @@ p(y_* \mid x_*, y) = \mathcal{N}\left(y_* \;\middle|\; m_N^T\phi_*,\;\; \sigma_N
 の信頼区間（青帯）、真の関数（灰破線）、訓練データ（黒点）を重ねたものです。灰色の帯は訓練範囲 \([0,1]\)
 の外（外挿領域）を示します。\(N=8\)
 では外挿領域で信頼区間が大きく広がり、真の関数から予測平均が大きく外れているのに対し、\(N=100\)
-では同じ外挿領域でも信頼区間の広がりが明確に小さいことが視覚的にも確認できます。</p><p><img src=/posts/20210108_bayes/fig8.png alt="N=8とN=100でのベイズ予測分布の比較。データが増えると外挿領域の不確実性が大きく縮小する"></p><h2 id=6-実験結果既存の可視化>6. 実験結果（既存の可視化）</h2><ul><li><strong>データ</strong>: \(y = \sin(2\pi x)\)
+では同じ外挿領域でも信頼区間の広がりが明確に小さいことが視覚的にも確認できます。</p><p><img src=/posts/20210108_bayes/fig8.png alt="N=8とN=100でのベイズ予測分布の比較。データが増えると外挿領域の不確実性が大きく縮小する" width=1430 height=585 loading=lazy decoding=async></p><h2 id=6-実験結果既存の可視化>6. 実験結果（既存の可視化）</h2><ul><li><strong>データ</strong>: \(y = \sin(2\pi x)\)
 からノイズを加えて生成した15点の訓練データ</li><li><strong>基底関数</strong>: 9次の多項式 (\(f_j(x) = x^j, j=0, ..., 9\)
 )</li><li><strong>ハイパーパラメータ</strong>: \(\alpha=1.0, \beta=10.0\)
 （5節(b)の数値検証と同じ設定）</li></ul><h4 id=最小二乗推定--最尤推定>最小二乗推定 / 最尤推定</h4><p>訓練データに強く適合しようとするため、データのない領域で予測が大きく振動し、過学習を起こしています。
-<img src=/posts/20210108_bayes/fig1.png alt=最小二乗推定による回帰結果（過学習の例）></p><h4 id=map推定>MAP推定</h4><p>事前分布（正則化）の効果により、過学習が抑制され、より滑らかな予測曲線が得られています。
-<img src=/posts/20210108_bayes/fig2.png alt=MAP推定による回帰結果（正則化で過学習を抑制）></p><h4 id=ベイズ推定>ベイズ推定</h4><p>MAP推定と同様に滑らかな予測（平均値、実線）が得られると同時に、訓練データが少ない領域では予測の不確実性が増大し、信頼区間（青い影の領域）が広がっていることがわかります。
-<img src=/posts/20210108_bayes/fig3.png alt=ベイズ推定による回帰結果（信頼区間付き）></p><h4 id=モデルの評価決定係数->モデルの評価（決定係数 \(R^2\)
+<img src=/posts/20210108_bayes/fig1.png alt=最小二乗推定による回帰結果（過学習の例） width=1400 height=467 loading=lazy decoding=async></p><h4 id=map推定>MAP推定</h4><p>事前分布（正則化）の効果により、過学習が抑制され、より滑らかな予測曲線が得られています。
+<img src=/posts/20210108_bayes/fig2.png alt=MAP推定による回帰結果（正則化で過学習を抑制） width=1400 height=467 loading=lazy decoding=async></p><h4 id=ベイズ推定>ベイズ推定</h4><p>MAP推定と同様に滑らかな予測（平均値、実線）が得られると同時に、訓練データが少ない領域では予測の不確実性が増大し、信頼区間（青い影の領域）が広がっていることがわかります。
+<img src=/posts/20210108_bayes/fig3.png alt=ベイズ推定による回帰結果（信頼区間付き） width=1400 height=467 loading=lazy decoding=async></p><h4 id=モデルの評価決定係数->モデルの評価（決定係数 \(R^2\)
 ）</h4><p>決定係数は、モデルの当てはまりの良さを示す指標（1に近いほど良い）です。MAP推定とベイズ推定（の平均）が、最小二乗法よりも高いスコアを示しています。
-<img src=/posts/20210108_bayes/fig4.png alt=各推定手法の決定係数R2の比較></p><h4 id=ハイパーパラメータ--の影響>ハイパーパラメータ \(\beta\)
+<img src=/posts/20210108_bayes/fig4.png alt=各推定手法の決定係数R2の比較 width=818 height=142 loading=lazy decoding=async></p><h4 id=ハイパーパラメータ--の影響>ハイパーパラメータ \(\beta\)
 の影響</h4><p>ベイズ推定において、尤度の精度パラメータ \(\beta\)
 （ノイズの逆分散）を大きくすると、モデルは訓練データにより強く適合しようとします。値を大きくしすぎると、信頼区間が狭まり、過学習に近づいていく様子がわかります。</p><ul><li>\(\beta=50\)
-<img src=/posts/20210108_bayes/fig5.png alt="ベイズ推定 beta=50のときの予測結果"></li><li>\(\beta=100\)
-<img src=/posts/20210108_bayes/fig6.png alt="ベイズ推定 beta=100のときの予測結果"></li><li>\(\beta=1000\)
-<img src=/posts/20210108_bayes/fig7.png alt="ベイズ推定 beta=1000のときの予測結果"></li></ul><h2 id=まとめ>まとめ</h2><ul><li><strong>最小二乗法・最尤推定</strong>: シンプルで高速だが、過学習しやすい。</li><li><strong>MAP推定</strong>: 事前分布（正則化）を導入することで、過学習を抑制できる。ガウス事前分布のMAP推定は、正則化係数 \(\lambda=\alpha/\beta\)
+<img src=/posts/20210108_bayes/fig5.png alt="ベイズ推定 beta=50のときの予測結果" width=1400 height=467 loading=lazy decoding=async></li><li>\(\beta=100\)
+<img src=/posts/20210108_bayes/fig6.png alt="ベイズ推定 beta=100のときの予測結果" width=1400 height=467 loading=lazy decoding=async></li><li>\(\beta=1000\)
+<img src=/posts/20210108_bayes/fig7.png alt="ベイズ推定 beta=1000のときの予測結果" width=1400 height=467 loading=lazy decoding=async></li></ul><h2 id=まとめ>まとめ</h2><ul><li><strong>最小二乗法・最尤推定</strong>: シンプルで高速だが、過学習しやすい。</li><li><strong>MAP推定</strong>: 事前分布（正則化）を導入することで、過学習を抑制できる。ガウス事前分布のMAP推定は、正則化係数 \(\lambda=\alpha/\beta\)
 のリッジ回帰と厳密に等価である（4.2節で証明、5節(b)で \(10^{-15}\)
 精度の数値一致を確認）。</li><li><strong>ベイズ推定</strong>: パラメータの不確実性を事後共分散 \(S_N\)
 として保持し、予測分布の分散 \(\sigma_N^2(x_*)=\beta^{-1}+\phi_*^TS_N\phi_*\)

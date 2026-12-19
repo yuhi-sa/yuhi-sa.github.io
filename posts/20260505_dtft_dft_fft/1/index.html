@@ -195,7 +195,7 @@ December 19, 2026
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>legend</span><span class=p>()</span>
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>tight_layout</span><span class=p>()</span>
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>savefig</span><span class=p>(</span><span class=s2>&#34;dft_fft_timing.png&#34;</span><span class=p>,</span> <span class=n>dpi</span><span class=o>=</span><span class=mi>150</span><span class=p>)</span>
-</span></span></code></pre></div><p><img src=/posts/20260505_dtft_dft_fft/dft_fft_timing.png alt="DFT直接計算とnp.fft.fftの計算時間比較（両対数プロット、7回計測の中央値）。N=64からN=4096まで、DFT直接計算（青、傾き1.95）はnp.fft.fft（赤、傾き0.44）より一貫して遅く、N=4096では約9394倍の速度差になる"></p><p>図から、\(N=64\)
+</span></span></code></pre></div><p><img src=/posts/20260505_dtft_dft_fft/dft_fft_timing.png alt="DFT直接計算とnp.fft.fftの計算時間比較（両対数プロット、7回計測の中央値）。N=64からN=4096まで、DFT直接計算（青、傾き1.95）はnp.fft.fft（赤、傾き0.44）より一貫して遅く、N=4096では約9394倍の速度差になる" width=1125 height=750 decoding=async></p><p>図から、\(N=64\)
 ではDFT/FFTの実行時間差は約18.5倍にとどまるのに対し、\(N=4096\)
 では約9394倍まで拡大していることが分かります。前節の理論値の表と合わせると、\(N=2^{20}\)
 付近まで外挿すれば数万倍規模の差になることが見積もれます。</p><h3 id=dtftの可視化参考>DTFTの可視化（参考）</h3><p>DFTビンの「間」の値を見たい場合は、信号をゼロパディングしてからFFTすると、DTFTを細かくサンプリングしたものが得られます。これは新しい情報を追加するわけではなく、連続スペクトル \(X(e^{j\omega})\)
@@ -240,7 +240,7 @@ December 19, 2026
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>savefig</span><span class=p>(</span><span class=s2>&#34;dtft_visualization.png&#34;</span><span class=p>,</span> <span class=n>dpi</span><span class=o>=</span><span class=mi>150</span><span class=p>)</span>
 </span></span></code></pre></div><p>出力:</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>DFT  ピーク: freq=0.0938  |X|=15.39
 </span></span><span class=line><span class=cl>DTFT ピーク: freq=0.1003  |X|=16.66
-</span></span></code></pre></div><p><img src=/posts/20260505_dtft_dft_fft/dtft_visualization.png alt="DFTビン（赤、N=32）と、ゼロパディングで密にサンプリングしたDTFT近似（青、N_pad=4096）の比較。信号の真の周波数0.1 cycles/sampleがDFTのビン間隔1/32=0.03125の整数倍でないため、最も近いDFTビン（freq=0.0938）の振幅15.39は、DTFT上の真のピーク振幅16.66より約7.6%低くなっている（スペクトル漏れ）"></p><p>DFTビン（赤）が連続なDTFT曲線（青）の特定の点を取り出したものであることが直観的に分かります。さらにこの実測値は<strong>スペクトル漏れ</strong>を具体的に示しています。信号の真の周波数は \(0.1\)
+</span></span></code></pre></div><p><img src=/posts/20260505_dtft_dft_fft/dtft_visualization.png alt="DFTビン（赤、N=32）と、ゼロパディングで密にサンプリングしたDTFT近似（青、N_pad=4096）の比較。信号の真の周波数0.1 cycles/sampleがDFTのビン間隔1/32=0.03125の整数倍でないため、最も近いDFTビン（freq=0.0938）の振幅15.39は、DTFT上の真のピーク振幅16.66より約7.6%低くなっている（スペクトル漏れ）" width=1275 height=675 loading=lazy decoding=async></p><p>DFTビン（赤）が連続なDTFT曲線（青）の特定の点を取り出したものであることが直観的に分かります。さらにこの実測値は<strong>スペクトル漏れ</strong>を具体的に示しています。信号の真の周波数は \(0.1\)
 cycles/sample ですが、\(N=32\)
 点のDFTのビン間隔は \(\Delta f = 1/32 = 0.03125\)
 であり、\(0.1 / 0.03125 = 3.2\)

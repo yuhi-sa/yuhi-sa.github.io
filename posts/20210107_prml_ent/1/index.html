@@ -18,7 +18,7 @@ July 16, 2026
 は1以下の値をとるため、情報量が非負になるように負号をつけます。</p>\[ h(x) = -\log_2 p(x) \]<p>情報の単位は、対数の底として2を用いた場合、<strong>ビット (bit)</strong> となります。</p><h2 id=エントロピー>エントロピー</h2><p>エントロピーは、ある確率変数 \(X\)
 が生成する情報の<strong>平均情報量</strong>を表します。これは、情報量 \(h(x)\)
 を確率分布 \(p(x)\)
-で期待値をとることで計算されます。</p>\[ H[X] = \mathbb{E}\_{p(x)}[h(x)] = -\sum_x p(x) \log_2 p(x) \]<p>エントロピーは、確率変数の「不確実性」や「予測の難しさ」の度合いと解釈できます。</p><ul><li><strong>エントロピーが低い</strong>: 分布が特定の少数の値に集中している（ピークが鋭い）状態。結果が予測しやすいため、不確実性は低い。</li><li><strong>エントロピーが高い</strong>: 分布が多くの値にわたって広がっている（一様に近い）状態。結果が予測しにくいため、不確実性は高い。</li></ul><p><img src=/posts/20210107_prml_ent/fig1.png alt=エントロピーの高低を示す確率分布の比較図></p><p><strong>ノイズなし符号化定理</strong>によれば、エントロピーは、ある確率変数の値を誤りなく送信するために必要なビット数の下限を与えます。例えば、出現確率が不均一な文字を符号化する場合、よく出現する文字には短い符号を、稀にしか出現しない文字には長い符号を割り当てることで、平均符号長をエントロピーに近づけることができます。</p><p>重要な性質として、離散エントロピー \(H[X]\)
+で期待値をとることで計算されます。</p>\[ H[X] = \mathbb{E}\_{p(x)}[h(x)] = -\sum_x p(x) \log_2 p(x) \]<p>エントロピーは、確率変数の「不確実性」や「予測の難しさ」の度合いと解釈できます。</p><ul><li><strong>エントロピーが低い</strong>: 分布が特定の少数の値に集中している（ピークが鋭い）状態。結果が予測しやすいため、不確実性は低い。</li><li><strong>エントロピーが高い</strong>: 分布が多くの値にわたって広がっている（一様に近い）状態。結果が予測しにくいため、不確実性は高い。</li></ul><p><img src=/posts/20210107_prml_ent/fig1.png alt=エントロピーの高低を示す確率分布の比較図 width=1686 height=928 decoding=async></p><p><strong>ノイズなし符号化定理</strong>によれば、エントロピーは、ある確率変数の値を誤りなく送信するために必要なビット数の下限を与えます。例えば、出現確率が不均一な文字を符号化する場合、よく出現する文字には短い符号を、稀にしか出現しない文字には長い符号を割り当てることで、平均符号長をエントロピーに近づけることができます。</p><p>重要な性質として、離散エントロピー \(H[X]\)
 は確率変数の取りうる値をどう「呼び替える」（ラベルを付け替える）かに依存しません。エントロピーは確率質量 \(p(x)\)
 のみで決まり、\(x\)
 というラベル自体には依存しないためです。後述するように、この不変性は連続確率変数に拡張した際には<strong>成り立たなくなります</strong>。</p><h3 id=微分エントロピー>微分エントロピー</h3><p>離散確率変数のエントロピーを連続確率変数に拡張したものが<strong>微分エントロピー</strong>です。単純に和を積分に置き換えると、次のようになります。</p>\[ h(X) = -\int p(x) \ln p(x)\, dx \tag{1}\]<p>ここで注意が必要なのは、連続確率変数の場合、特定の値 \(x\)
@@ -209,7 +209,7 @@ July 16, 2026
 の微分エントロピーを \(\sigma\)
 の関数として描いたものです。\(\sigma^*\approx0.2420\)
 で符号が反転し、それより小さい \(\sigma\)
-では常に負になることが視覚的にもわかります。プロット上の点は、上記コードで数値的に検証した値です。</p><p><img src=/posts/20210107_prml_ent/differential_entropy_sigma.png alt=ガウス分布N(0,sigma^2)の微分エントロピーのsigma依存性、sigma*で符号反転></p><h3 id=klダイバージェンスの非対称性>KLダイバージェンスの非対称性</h3><p>具体的な2組の分布ペア（ベルヌーイ分布とガウス分布）で \(D_{KL}(p\|q)\)
+では常に負になることが視覚的にもわかります。プロット上の点は、上記コードで数値的に検証した値です。</p><p><img src=/posts/20210107_prml_ent/differential_entropy_sigma.png alt=ガウス分布N(0,sigma^2)の微分エントロピーのsigma依存性、sigma*で符号反転 width=1200 height=780 loading=lazy decoding=async></p><h3 id=klダイバージェンスの非対称性>KLダイバージェンスの非対称性</h3><p>具体的な2組の分布ペア（ベルヌーイ分布とガウス分布）で \(D_{KL}(p\|q)\)
 と \(D_{KL}(q\|p)\)
 を計算し、両者が異なることを確認します。</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>numpy</span> <span class=k>as</span> <span class=nn>np</span>
 </span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>scipy</span> <span class=kn>import</span> <span class=n>stats</span>
@@ -288,7 +288,7 @@ July 16, 2026
 の広がり（分散 \(1\)
 ）を強引に押し込める格好になり、\(\ln(s_2/s_1)\)
 の項が負に効く一方で二次形式の項が大きくなるためです。</p><p>下図左は \(p,q\)
-の密度と両方向のKL値、右はベルヌーイ・ガウス両方の例を並べた棒グラフです。</p><p><img src=/posts/20210107_prml_ent/kl_asymmetry.png alt=p(x)とq(x)の密度、およびKLダイバージェンスの非対称性を示す棒グラフ></p><h3 id=イェンセンの不等式ギブスの不等式の非負性チェック>イェンセンの不等式（ギブスの不等式）の非負性チェック</h3><p>式(4)の非負性を、多数のランダムな離散分布ペア・ガウス分布ペアで確認します。あわせて、\(p=q\)
+の密度と両方向のKL値、右はベルヌーイ・ガウス両方の例を並べた棒グラフです。</p><p><img src=/posts/20210107_prml_ent/kl_asymmetry.png alt=p(x)とq(x)の密度、およびKLダイバージェンスの非対称性を示す棒グラフ width=1650 height=750 loading=lazy decoding=async></p><h3 id=イェンセンの不等式ギブスの不等式の非負性チェック>イェンセンの不等式（ギブスの不等式）の非負性チェック</h3><p>式(4)の非負性を、多数のランダムな離散分布ペア・ガウス分布ペアで確認します。あわせて、\(p=q\)
 のとき厳密に \(0\)
 になること、\(p\neq q\)
 の場合は（差が小さくても）厳密に正になることも確認します。</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>numpy</span> <span class=k>as</span> <span class=nn>np</span>

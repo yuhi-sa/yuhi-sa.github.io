@@ -143,7 +143,7 @@ is exactly \(-3.0103\)
 dB regardless of order (from equation \((1)\)
 , \(|H(j\Omega_c)|^2 = 1/2\)
 independent of \(N\)
-). Overlaying the frequency responses by order makes the difference in roll-off slope visually clear.</p><p><img src=/posts/20260226_butterworth/order_comparison.png alt="Butterworth filter frequency response by order (fc=100Hz)"></p><p>Next, we compute the measured roll-off from the gain change over one decade (\(10f_c\)
+). Overlaying the frequency responses by order makes the difference in roll-off slope visually clear.</p><p><img src=/posts/20260226_butterworth/order_comparison.png alt="Butterworth filter frequency response by order (fc=100Hz)" width=1350 height=930 decoding=async></p><p>Next, we compute the measured roll-off from the gain change over one decade (\(10f_c\)
 to \(100f_c\)
 ) and compare it against the theoretical \(-20N\)
 dB/decade.</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>numpy</span> <span class=k>as</span> <span class=nn>np</span>
@@ -169,7 +169,7 @@ dB/decade.</p><div class=highlight><pre tabindex=0 class=chroma><code class=lang
 </span></span><span class=line><span class=cl>N=4: theoretical -80 dB/decade, measured -81.159 dB/decade, diff -1.159 dB
 </span></span><span class=line><span class=cl>N=6: theoretical -120 dB/decade, measured -121.738 dB/decade, diff -1.738 dB
 </span></span><span class=line><span class=cl>N=8: theoretical -160 dB/decade, measured -162.317 dB/decade, diff -2.317 dB
-</span></span></code></pre></div><p><img src=/posts/20260226_butterworth/rolloff_verification.png alt="Roll-off slope by order: theoretical vs. measured"></p><p><strong>Edge case</strong>: the deviation from the theoretical value grows with order. This is because the analog prototype follows exactly \(-20N\)
+</span></span></code></pre></div><p><img src=/posts/20260226_butterworth/rolloff_verification.png alt="Roll-off slope by order: theoretical vs. measured" width=1200 height=825 loading=lazy decoding=async></p><p><strong>Edge case</strong>: the deviation from the theoretical value grows with order. This is because the analog prototype follows exactly \(-20N\)
 dB/decade, whereas the bilinear-transformed digital filter compresses the high-frequency axis logarithmically (the warping effect). Indeed, evaluating the same filter as an analog design with <code>signal.butter(..., analog=True)</code> gives slopes of exactly \(-40.000, -80.000, -120.000, -160.000\)
 dB/decade for \(N=2,4,6,8\)
 over \(10f_c\)

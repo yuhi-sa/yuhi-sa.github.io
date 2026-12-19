@@ -84,7 +84,7 @@ x_m = \cos\!\left(\frac{m\pi}{N}\right), \qquad T_N(x_m) = (-1)^m \qquad (m=0,1,
 個）を示したものです。\(|x|\leq 1\)
 では \(\pm 1\)
 の間を等振幅で往復し、\(|x|>1\)
-では急峻に発散する様子が確認できます。</p><p><img src=/posts/20260314_chebyshev_filter/equiripple_chebyshev.png alt=チェビシェフ多項式T6(x)の等振幅振動と急峻な発散></p><h2 id=チェビシェフi型フィルタ>チェビシェフI型フィルタ</h2><h3 id=振幅特性>振幅特性</h3><p>\(N\)
+では急峻に発散する様子が確認できます。</p><p><img src=/posts/20260314_chebyshev_filter/equiripple_chebyshev.png alt=チェビシェフ多項式T6(x)の等振幅振動と急峻な発散 width=1350 height=900 decoding=async></p><h2 id=チェビシェフi型フィルタ>チェビシェフI型フィルタ</h2><h3 id=振幅特性>振幅特性</h3><p>\(N\)
 次チェビシェフI型ローパスフィルタの振幅二乗関数は次の式で定義されます。</p>\[|H(j\Omega)|^2 = \frac{1}{1 + \varepsilon^2 T_N^2\!\left(\dfrac{\Omega}{\Omega_p}\right)} \tag{2}\]<p>ここで、</p><ul><li>\(\varepsilon\)
 : リップル係数（\(\varepsilon > 0\)
 ）</li><li>\(\Omega_p\)
@@ -212,7 +212,7 @@ dB で比較します。</p><div class=highlight><pre tabindex=0 class=chroma><c
 </span></span><span class=line><span class=cl>最大絶対誤差      : 1.3472894910096233e-16
 </span></span></code></pre></div><p>導出式とSciPyの結果は浮動小数点誤差（\(10^{-16}\)
 オーダー）の範囲で完全に一致しました。下図は、この \(N=6\)
-のチェビシェフI型の極（楕円上）と、同次数のバターワースの極（円上）を重ねて描いたものです。チェビシェフI型の極は虚軸に近い狭い楕円上に集まっており、これが同次数でもバターワースより急峻な遷移帯域を生む理由です。</p><p><img src=/posts/20260314_chebyshev_filter/chebyshev_pole_ellipse.png alt=チェビシェフI型とバターワースの極配置比較></p><p><strong>エッジケース：高次・低リップルでの極の虚軸接近</strong>：楕円の半短軸は \(\sinh(v)=\sinh(\operatorname{arcsinh}(1/\varepsilon)/N)\)
+のチェビシェフI型の極（楕円上）と、同次数のバターワースの極（円上）を重ねて描いたものです。チェビシェフI型の極は虚軸に近い狭い楕円上に集まっており、これが同次数でもバターワースより急峻な遷移帯域を生む理由です。</p><p><img src=/posts/20260314_chebyshev_filter/chebyshev_pole_ellipse.png alt=チェビシェフI型とバターワースの極配置比較 width=1200 height=1200 loading=lazy decoding=async></p><p><strong>エッジケース：高次・低リップルでの極の虚軸接近</strong>：楕円の半短軸は \(\sinh(v)=\sinh(\operatorname{arcsinh}(1/\varepsilon)/N)\)
 で決まります。\(N\)
 を大きくする、あるいは \(R_p\)
 （したがって \(\varepsilon\)

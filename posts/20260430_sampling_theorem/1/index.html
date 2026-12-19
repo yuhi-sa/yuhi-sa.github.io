@@ -230,7 +230,7 @@ MHz にかなり近い）で標本化しても情報が失われません。ADC�
 </span></span></code></pre></div><p>実行結果:</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-fallback data-lang=fallback><span class=line><span class=cl>信号周波数: 130 Hz
 </span></span><span class=line><span class=cl>サンプリング周波数: 200 Hz (ナイキスト: 100 Hz)
 </span></span><span class=line><span class=cl>エイリアス周波数: 70 Hz
-</span></span></code></pre></div><p>130Hzの信号が200Hzでサンプリングされることで70Hzとして現れることが実測値でも確認できます。時間領域（上）では低サンプリングレートの点列（赤丸）が70Hzの波形（赤破線）にきれいに乗っており、周波数領域（下）でもfs=1000Hzでは130Hzにピークがあるのに対し、fs=200Hzでは70Hzにピークが出現しています。</p><p><img src=/posts/20260430_sampling_theorem/aliasing_time_freq.png alt="エイリアシングの時間領域・周波数領域比較（130Hzの信号がfs=200Hzで70Hzに折り返る）"></p><h3 id=実装2スペクトル折り返しの全貌>実装2：スペクトル折り返しの全貌</h3><p>サンプリング周波数に対して様々な周波数の信号がどの周波数に折り返されるかを系統的に示します。</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>numpy</span> <span class=k>as</span> <span class=nn>np</span>
+</span></span></code></pre></div><p>130Hzの信号が200Hzでサンプリングされることで70Hzとして現れることが実測値でも確認できます。時間領域（上）では低サンプリングレートの点列（赤丸）が70Hzの波形（赤破線）にきれいに乗っており、周波数領域（下）でもfs=1000Hzでは130Hzにピークがあるのに対し、fs=200Hzでは70Hzにピークが出現しています。</p><p><img src=/posts/20260430_sampling_theorem/aliasing_time_freq.png alt="エイリアシングの時間領域・周波数領域比較（130Hzの信号がfs=200Hzで70Hzに折り返る）" width=1500 height=900 decoding=async></p><h3 id=実装2スペクトル折り返しの全貌>実装2：スペクトル折り返しの全貌</h3><p>サンプリング周波数に対して様々な周波数の信号がどの周波数に折り返されるかを系統的に示します。</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>numpy</span> <span class=k>as</span> <span class=nn>np</span>
 </span></span><span class=line><span class=cl><span class=kn>import</span> <span class=nn>matplotlib.pyplot</span> <span class=k>as</span> <span class=nn>plt</span>
 </span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl><span class=n>fs</span> <span class=o>=</span> <span class=mi>1000</span>   <span class=c1># サンプリング周波数 [Hz]</span>
@@ -253,7 +253,7 @@ MHz にかなり近い）で標本化しても情報が失われません。ADC�
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>ylim</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=n>fn</span> <span class=o>*</span> <span class=mf>1.1</span><span class=p>)</span>
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>tight_layout</span><span class=p>()</span>
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>show</span><span class=p>()</span>
-</span></span></code></pre></div><p><img src=/posts/20260430_sampling_theorem/frequency_folding.png alt="周波数折り返し特性：三角波状のパターンがfs=1000Hzを周期に繰り返す"></p><p>このグラフの三角波状パターンがナイキスト周波数での「折り返し」を視覚的に示します。\(0\)
+</span></span></code></pre></div><p><img src=/posts/20260430_sampling_theorem/frequency_folding.png alt="周波数折り返し特性：三角波状のパターンがfs=1000Hzを周期に繰り返す" width=1500 height=750 loading=lazy decoding=async></p><p>このグラフの三角波状パターンがナイキスト周波数での「折り返し」を視覚的に示します。\(0\)
 から \(f_s/2 = 500\)
 Hz の間の信号（緑の領域）はそのまま観測されますが、\(f_s/2\)
 を超えると折り返しが始まり、\(f_s = 1000\)
@@ -355,7 +355,7 @@ Hzにエイリアシングします。実測では、AAFなしの場合の400Hz�
 （元の600Hz成分の振幅と一致）ですが、8次バターワースフィルタ（カットオフ450Hz）を適用すると600Hzでのフィルタゲインが \(-20.46\)
 dB まで減衰しており、その結果400Hzでの残留振幅は \(0.045634\)
 まで下がります。これはおよそ \(20.79\)
-dB の抑制に相当し、完全にゼロにはならないものの、実用上十分なレベルまでエイリアス成分が抑えられていることが数値で確認できます。フィルタの次数を上げる、あるいはオーバーサンプリング比を増やしてカットオフとナイキスト周波数のマージンを広げることで、さらなる抑制が可能です。</p><p><img src=/posts/20260430_sampling_theorem/antialiasing_filter.png alt=アンチエイリアシングフィルタの効果：フィルタ周波数応答（上）、AAFなしのスペクトル（中）、AAFありのスペクトル（下）></p><h3 id=実装4scipysignalresampleによるリサンプリング>実装4：scipy.signal.resampleによるリサンプリング</h3><p><code>scipy.signal.resample</code> はFFTベースのリサンプリングを実装しており、アップサンプリングとダウンサンプリングの両方に利用できます。</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>numpy</span> <span class=k>as</span> <span class=nn>np</span>
+dB の抑制に相当し、完全にゼロにはならないものの、実用上十分なレベルまでエイリアス成分が抑えられていることが数値で確認できます。フィルタの次数を上げる、あるいはオーバーサンプリング比を増やしてカットオフとナイキスト周波数のマージンを広げることで、さらなる抑制が可能です。</p><p><img src=/posts/20260430_sampling_theorem/antialiasing_filter.png alt=アンチエイリアシングフィルタの効果：フィルタ周波数応答（上）、AAFなしのスペクトル（中）、AAFありのスペクトル（下） width=1500 height=1500 loading=lazy decoding=async></p><h3 id=実装4scipysignalresampleによるリサンプリング>実装4：scipy.signal.resampleによるリサンプリング</h3><p><code>scipy.signal.resample</code> はFFTベースのリサンプリングを実装しており、アップサンプリングとダウンサンプリングの両方に利用できます。</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>numpy</span> <span class=k>as</span> <span class=nn>np</span>
 </span></span><span class=line><span class=cl><span class=kn>import</span> <span class=nn>matplotlib.pyplot</span> <span class=k>as</span> <span class=nn>plt</span>
 </span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>scipy.signal</span> <span class=kn>import</span> <span class=n>resample</span><span class=p>,</span> <span class=n>butter</span><span class=p>,</span> <span class=n>sosfilt</span>
 </span></span><span class=line><span class=cl>
@@ -419,7 +419,7 @@ dB の抑制に相当し、完全にゼロにはならないものの、実用�
 </span></span></code></pre></div><p>実行結果:</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-fallback data-lang=fallback><span class=line><span class=cl>元信号:             1000 サンプル (1000 Hz)
 </span></span><span class=line><span class=cl>ダウンサンプリング: 400 サンプル (400 Hz)
 </span></span><span class=line><span class=cl>アップサンプリング: 4000 サンプル (4000 Hz)
-</span></span></code></pre></div><p><code>scipy.signal.resample</code> はFFTによってスペクトルを計算し、必要なサンプル数にトリミング（ダウンサンプリング）またはゼロ埋め（アップサンプリング）してIDFFTを適用します。この手法は内部的にアンチエイリアシングを処理しますが、任意比のリサンプリングが可能という利点があります。</p><p><img src=/posts/20260430_sampling_theorem/resampling_comparison.png alt=リサンプリングの比較：元信号（上）、400Hzへのダウンサンプリング後（中）、4000Hzへのアップサンプリング後（下）のスペクトル></p><p>図から、ダウンサンプリング後も50Hzと120Hzの2つの成分が正しく保持されている（ナイキスト周波数200Hzを下回っているため）ことが視覚的に確認できます。アップサンプリング後も同じ2つの成分がそのままの周波数位置に保たれており、スペクトル内容を変えずにサンプル数だけが変化していることがわかります。</p><h3 id=実装5帯域通過標本化サブナイキストサンプリングの数値検証>実装5：帯域通過標本化（サブナイキストサンプリング）の数値検証</h3><p>前節で導出した式 \((14)\)
+</span></span></code></pre></div><p><code>scipy.signal.resample</code> はFFTによってスペクトルを計算し、必要なサンプル数にトリミング（ダウンサンプリング）またはゼロ埋め（アップサンプリング）してIDFFTを適用します。この手法は内部的にアンチエイリアシングを処理しますが、任意比のリサンプリングが可能という利点があります。</p><p><img src=/posts/20260430_sampling_theorem/resampling_comparison.png alt=リサンプリングの比較：元信号（上）、400Hzへのダウンサンプリング後（中）、4000Hzへのアップサンプリング後（下）のスペクトル width=1500 height=1350 loading=lazy decoding=async></p><p>図から、ダウンサンプリング後も50Hzと120Hzの2つの成分が正しく保持されている（ナイキスト周波数200Hzを下回っているため）ことが視覚的に確認できます。アップサンプリング後も同じ2つの成分がそのままの周波数位置に保たれており、スペクトル内容を変えずにサンプル数だけが変化していることがわかります。</p><h3 id=実装5帯域通過標本化サブナイキストサンプリングの数値検証>実装5：帯域通過標本化（サブナイキストサンプリング）の数値検証</h3><p>前節で導出した式 \((14)\)
 が実際に成り立つことを、\([20, 25]\)
 MHz 帯にある2つのトーン（22 MHz, 24 MHz）を \(f_s = 13\)
 MHz（\(n=4\)
@@ -454,7 +454,7 @@ MHz（\(n=4\)
 </span></span><span class=line><span class=cl>観測ピーク: f=4.0000 MHz, 振幅=1.0000
 </span></span></code></pre></div><p>理論式 \((10)\)
 から予測したエイリアス周波数（22 MHz → 4.0 MHz、24 MHz → 2.0 MHz）と、実際にFFTで観測されたピーク周波数が完全に一致しています。振幅も元の係数（1.0 と 0.6）をそのまま保持しており、\(f_s = 13\)
-MHz という低いレートでの標本化でも情報が失われていないことが数値的に確認できます。</p><p><img src=/posts/20260430_sampling_theorem/bandpass_sampling.png alt="帯域通過標本化：fs=13MHzで[20,25]MHz帯の2トーンを標本化すると、ベースバンド上の2MHzと4MHzに一意に写像される"></p><h2 id=アップサンプリングとダウンサンプリング>アップサンプリングとダウンサンプリング</h2><h3 id=デシメーションダウンサンプリング>デシメーション（ダウンサンプリング）</h3><p>整数比 \(M\)
+MHz という低いレートでの標本化でも情報が失われていないことが数値的に確認できます。</p><p><img src=/posts/20260430_sampling_theorem/bandpass_sampling.png alt="帯域通過標本化：fs=13MHzで[20,25]MHz帯の2トーンを標本化すると、ベースバンド上の2MHzと4MHzに一意に写像される" width=1500 height=750 loading=lazy decoding=async></p><h2 id=アップサンプリングとダウンサンプリング>アップサンプリングとダウンサンプリング</h2><h3 id=デシメーションダウンサンプリング>デシメーション（ダウンサンプリング）</h3><p>整数比 \(M\)
 のダウンサンプリング（デシメーション）は次の手順で行います。</p><ol><li><strong>アンチエイリアシングLPF</strong>：カットオフ \(f_s/(2M)\)
 でフィルタリング</li><li><strong>\(M\)
 サンプルに1つを保持</strong>：\(y[n] = x[Mn]\)</li></ol><p>手順1を省略すると、新しいナイキスト周波数 \(f_s/(2M)\)

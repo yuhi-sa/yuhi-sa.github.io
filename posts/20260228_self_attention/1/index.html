@@ -112,7 +112,7 @@ July 18, 2026
 </span></span><span class=line><span class=cl>  [0.268 0.243 0.254 0.235]
 </span></span><span class=line><span class=cl>  [0.242 0.259 0.248 0.251]]
 </span></span></code></pre></div><p>各行の和はいずれも1.0（softmaxの性質どおり）です。重みは0.235〜0.268の狭い範囲に収まっており、これは<code>W_Q</code>, <code>W_K</code>をスケール0.1の小さな初期値にしたため、\(QK^T/\sqrt{d_k}\)
-の値が小さく、softmaxがほぼ一様分布に近い出力になっていることを反映しています（学習が進むと重みは特定のトークンに鋭く集中するようになります）。ヒートマップで可視化すると次のようになります。</p><p><img src=/posts/20260228_self_attention/attention_weights_heatmap.png alt=Attention重みのヒートマップ（4トークン間の相互注目度、色が濃いほど注目度が高い）></p><h2 id=multi-head-attention>Multi-Head Attention</h2><h3 id=動機と定式化>動機と定式化</h3><p>単一のAttentionヘッドでは、1つの表現空間でしか類似度を計算できません。Multi-Head Attentionは、Q, K, Vを \(h\)
+の値が小さく、softmaxがほぼ一様分布に近い出力になっていることを反映しています（学習が進むと重みは特定のトークンに鋭く集中するようになります）。ヒートマップで可視化すると次のようになります。</p><p><img src=/posts/20260228_self_attention/attention_weights_heatmap.png alt=Attention重みのヒートマップ（4トークン間の相互注目度、色が濃いほど注目度が高い） width=900 height=750 decoding=async></p><h2 id=multi-head-attention>Multi-Head Attention</h2><h3 id=動機と定式化>動機と定式化</h3><p>単一のAttentionヘッドでは、1つの表現空間でしか類似度を計算できません。Multi-Head Attentionは、Q, K, Vを \(h\)
 個の異なる部分空間に射影し、それぞれで独立にAttentionを計算することで、多様な関係性を同時に捉えます。</p>\[\text{MultiHead}(Q, K, V) = \text{Concat}(\text{head}_1, \ldots, \text{head}_h)W_O \tag{7}\]
 \[\text{head}_i = \text{Attention}(QW_Q^i, KW_K^i, VW_V^i) \tag{8}\]<p>各ヘッドの次元は \(d_k = d_v = d_{\text{model}} / h\)
 とするのが標準的です。\(W_O \in \mathbb{R}^{hd_v \times d_{\text{model}}}\)
@@ -191,7 +191,7 @@ July 18, 2026
 </span></span><span class=line><span class=cl>Head 1: 対角成分平均=0.1646, 最大重み=0.2142
 </span></span><span class=line><span class=cl>Head 2: 対角成分平均=0.1732, 最大重み=0.2187
 </span></span><span class=line><span class=cl>Head 3: 対角成分平均=0.1729, 最大重み=0.1976
-</span></span></code></pre></div><p>4つのヘッドそれぞれで最大重みの位置（どのトークンに最も注目するか）が異なっており、各ヘッドが独立した部分空間で異なる関係性を学習していることが確認できます。可視化すると、ヘッドごとに濃淡パターンが異なることが視覚的にも分かります。</p><p><img src=/posts/20260228_self_attention/multihead_attention_weights.png alt=4つのヘッドそれぞれのAttention重み（ヘッドごとに注目パターンが異なる）></p><h2 id=位置エンコーディング>位置エンコーディング</h2><p>Self-Attentionは入力の順序に対して不変（permutation-invariant）です。つまり、トークンの並びを変えても出力は同じ集合になります。系列中の位置情報を注入するために、位置エンコーディング（Positional Encoding）が必要です。</p><p>Transformerの原論文では正弦波ベースの位置エンコーディングが提案されています。</p>\[PE_{(pos, 2i)} = \sin\left(\frac{pos}{10000^{2i/d_{\text{model}}}}\right) \tag{9}\]
+</span></span></code></pre></div><p>4つのヘッドそれぞれで最大重みの位置（どのトークンに最も注目するか）が異なっており、各ヘッドが独立した部分空間で異なる関係性を学習していることが確認できます。可視化すると、ヘッドごとに濃淡パターンが異なることが視覚的にも分かります。</p><p><img src=/posts/20260228_self_attention/multihead_attention_weights.png alt=4つのヘッドそれぞれのAttention重み（ヘッドごとに注目パターンが異なる） width=2400 height=600 loading=lazy decoding=async></p><h2 id=位置エンコーディング>位置エンコーディング</h2><p>Self-Attentionは入力の順序に対して不変（permutation-invariant）です。つまり、トークンの並びを変えても出力は同じ集合になります。系列中の位置情報を注入するために、位置エンコーディング（Positional Encoding）が必要です。</p><p>Transformerの原論文では正弦波ベースの位置エンコーディングが提案されています。</p>\[PE_{(pos, 2i)} = \sin\left(\frac{pos}{10000^{2i/d_{\text{model}}}}\right) \tag{9}\]
 \[PE_{(pos, 2i+1)} = \cos\left(\frac{pos}{10000^{2i/d_{\text{model}}}}\right) \tag{10}\]<p>ここで \(pos\)
 は系列中の位置、\(i\)
 は次元のインデックスです。各次元で異なる周波数の正弦波を使うことで、位置ごとにユニークなパターンを生成します。</p><h3 id=実装と可視化>実装と可視化</h3><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=k>def</span> <span class=nf>positional_encoding</span><span class=p>(</span><span class=n>max_len</span><span class=p>,</span> <span class=n>d_model</span><span class=p>):</span>
@@ -233,7 +233,7 @@ July 18, 2026
 の値域そのもの）。可視化すると、次元が低い（左側の）列ほど周期が短く縞模様が細かく、次元が高い（右側の）列ほど周期が長くほぼ一色に近づく様子が分かります。これは分母の \(10000^{2i/d_{\text{model}}}\)
 が \(i\)
 とともに指数的に増大し、角周波数 \(1/10000^{2i/d_{\text{model}}}\)
-が小さくなるためです。低次元は高周波（隣接位置を区別する）、高次元は低周波（大域的な位置の傾向を表す）という役割分担により、様々なスケールの位置情報を同時にエンコードしています。</p><p><img src=/posts/20260228_self_attention/positional_encoding.png alt="正弦波位置エンコーディング（横軸: 次元、縦軸: 位置。低次元ほど周期が短い）"></p><h2 id=pytorchのnnmultiheadattentionとの比較>PyTorchのnn.MultiheadAttentionとの比較</h2><p>PyTorchには<code>nn.MultiheadAttention</code>が実装されています。ここではスクラッチ実装と同一の重みを設定し、出力が一致することを確認します。</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>torch</span>
+が小さくなるためです。低次元は高周波（隣接位置を区別する）、高次元は低周波（大域的な位置の傾向を表す）という役割分担により、様々なスケールの位置情報を同時にエンコードしています。</p><p><img src=/posts/20260228_self_attention/positional_encoding.png alt="正弦波位置エンコーディング（横軸: 次元、縦軸: 位置。低次元ほど周期が短い）" width=1500 height=900 loading=lazy decoding=async></p><h2 id=pytorchのnnmultiheadattentionとの比較>PyTorchのnn.MultiheadAttentionとの比較</h2><p>PyTorchには<code>nn.MultiheadAttention</code>が実装されています。ここではスクラッチ実装と同一の重みを設定し、出力が一致することを確認します。</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>torch</span>
 </span></span><span class=line><span class=cl><span class=kn>import</span> <span class=nn>torch.nn</span> <span class=k>as</span> <span class=nn>nn</span>
 </span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl><span class=n>np</span><span class=o>.</span><span class=n>random</span><span class=o>.</span><span class=n>seed</span><span class=p>(</span><span class=mi>42</span><span class=p>)</span>

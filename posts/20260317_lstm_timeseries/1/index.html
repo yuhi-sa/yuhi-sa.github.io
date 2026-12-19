@@ -232,7 +232,7 @@ July 18, 2026
 なので、忘却バイアスを \(+3\)
 で初期化すると \(f_t \approx 0.95\)
 となり、\(0.95^{100} \approx 6 \times 10^{-3}\)
-程度に留まる直接経路が支配的になって勾配が保存されます。<strong>「LSTMだから自動的に勾配消失が解決する」わけではなく、忘却ゲートが実際に1に近い値を取ってはじめて緩和が効く</strong>、という点が、この節で強調したい最も重要な注意点です。</p><p><img src=/posts/20260317_lstm_timeseries/gradient_norm_rnn_vs_lstm.png alt="RNN vs LSTM の時間方向の勾配ノルム減衰。系列長100・隠れ次元32・5シード平均。通常RNN（赤）とデフォルト初期化のLSTM（黄）はともに対数スケールで直線的に減衰し100ステップで20桁近く消失するのに対し、忘却ゲートバイアスを+3で初期化したLSTM（青）はほぼ一定のノルムを保つ"></p><h2 id=時系列予測へのlstmの適用>時系列予測へのLSTMの適用</h2><p>時系列予測では、過去 \(T\)
+程度に留まる直接経路が支配的になって勾配が保存されます。<strong>「LSTMだから自動的に勾配消失が解決する」わけではなく、忘却ゲートが実際に1に近い値を取ってはじめて緩和が効く</strong>、という点が、この節で強調したい最も重要な注意点です。</p><p><img src=/posts/20260317_lstm_timeseries/gradient_norm_rnn_vs_lstm.png alt="RNN vs LSTM の時間方向の勾配ノルム減衰。系列長100・隠れ次元32・5シード平均。通常RNN（赤）とデフォルト初期化のLSTM（黄）はともに対数スケールで直線的に減衰し100ステップで20桁近く消失するのに対し、忘却ゲートバイアスを+3で初期化したLSTM（青）はほぼ一定のノルムを保つ" width=1760 height=992 decoding=async></p><h2 id=時系列予測へのlstmの適用>時系列予測へのLSTMの適用</h2><p>時系列予測では、過去 \(T\)
 時点の値 \(\{x_{t-T+1}, \ldots, x_t\}\)
 を入力として次時点 \(x_{t+1}\)
 を予測する<strong>Seq2One</strong>構成が基本です。</p><table><thead><tr><th>構成</th><th>入力</th><th>出力</th><th>用途</th></tr></thead><tbody><tr><td>Seq2One</td><td>系列 → 1点</td><td>1時点予測</td><td>単ステップ予測</td></tr><tr><td>Seq2Seq</td><td>系列 → 系列</td><td>複数時点予測</td><td>多ステップ予測</td></tr><tr><td>Encoder-Decoder</td><td>可変長入力</td><td>可変長出力</td><td>機械翻訳・異常検知</td></tr></tbody></table><h2 id=python実装pytorch>Python実装（PyTorch）</h2><h3 id=データ準備>データ準備</h3><p>正弦波にノイズを加えた合成データで予測を行います。</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>numpy</span> <span class=k>as</span> <span class=nn>np</span>

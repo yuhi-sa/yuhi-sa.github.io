@@ -86,7 +86,7 @@ July 18, 2026
 </span></span></code></pre></div><p>単純間引きでは 380 Hz の成分が新しいサンプリング周波数 \(f_s' = 250\)
 Hz に対して折り返し、\(380 - 250 = 130\)
 Hz → さらにナイキスト（125 Hz）で折り返して \(250 - 130 = 120\)
-Hz に偽ピークとして出現し、目的帯域を汚染します。<code>decimate</code> を使えばこの成分は間引き前にフィルタで除去されます。</p><p>実際にこのコードを実行すると、単純間引きでは 120 Hz の折り返しピークが <strong>-1.9 dB</strong>（元の50 Hzピークとほぼ同じ強さ）で現れるのに対し、<code>decimate</code> では同じ 120 Hz 付近の残留成分が <strong>-82.0 dB</strong> まで抑圧されることが確認できます（下図）。</p><p><img src=/posts/20260702_multirate_signal_processing/decimation_aliasing.png alt="マルチレート信号処理におけるデシメーションのエイリアシング検証。上段: 元信号(fs=1000Hz、50Hzと380Hzの2成分)。中段: フィルタなし単純間引き(fs=250Hz)では380Hz成分が120Hzに-1.9dBの強さで折り返る。下段: scipy.signal.decimateではアンチエイリアシングフィルタにより同じ120Hz付近が-82.0dBまで抑圧される"></p><p>なお <code>decimate</code> のデフォルトは8次Chebyshev I型IIRフィルタです。<code>zero_phase=True</code>（デフォルト）では <code>filtfilt</code> 相当の零位相フィルタリングが行われ、位相歪みを避けられます。線形位相が必要でフィルタ特性を明示したい場合は <code>ftype='fir'</code> を推奨します。また、\(M > 13\)
+Hz に偽ピークとして出現し、目的帯域を汚染します。<code>decimate</code> を使えばこの成分は間引き前にフィルタで除去されます。</p><p>実際にこのコードを実行すると、単純間引きでは 120 Hz の折り返しピークが <strong>-1.9 dB</strong>（元の50 Hzピークとほぼ同じ強さ）で現れるのに対し、<code>decimate</code> では同じ 120 Hz 付近の残留成分が <strong>-82.0 dB</strong> まで抑圧されることが確認できます（下図）。</p><p><img src=/posts/20260702_multirate_signal_processing/decimation_aliasing.png alt="マルチレート信号処理におけるデシメーションのエイリアシング検証。上段: 元信号(fs=1000Hz、50Hzと380Hzの2成分)。中段: フィルタなし単純間引き(fs=250Hz)では380Hz成分が120Hzに-1.9dBの強さで折り返る。下段: scipy.signal.decimateではアンチエイリアシングフィルタにより同じ120Hz付近が-82.0dBまで抑圧される" width=1350 height=1200 decoding=async></p><p>なお <code>decimate</code> のデフォルトは8次Chebyshev I型IIRフィルタです。<code>zero_phase=True</code>（デフォルト）では <code>filtfilt</code> 相当の零位相フィルタリングが行われ、位相歪みを避けられます。線形位相が必要でフィルタ特性を明示したい場合は <code>ftype='fir'</code> を推奨します。また、\(M > 13\)
 程度の大きな間引き率では、<code>decimate</code> を複数回に分けて段階的に適用するのが定石です（例：\(M = 32 \to 8 \times 4\)
 ）。</p><h2 id=アップサンプリング補間>アップサンプリング（補間）</h2><h3 id=ゼロ挿入とイメージ成分>ゼロ挿入とイメージ成分</h3><p>\(L\)
 倍のアップサンプリングは、まずサンプル間に \(L - 1\)
@@ -159,7 +159,7 @@ Hz などにイメージ成分が並びますが、補間フィルタを通す�
 <a href=https://yuhi-sa.github.io/posts/20260225_fft/1/>FFTによるスペクトル解析</a>
 と
 <a href=https://yuhi-sa.github.io/posts/20260228_fft_window_psd/1/>窓関数とPSD</a>
-を参照してください。</p><p>実測では、ゼロ挿入のみの場合 500 Hz 成分の複製（イメージ）が 7500 Hz・8500 Hz に元と同じ振幅（0 dB）で現れます。<code>upfirdn</code> で補間フィルタを通すとこの帯域は <strong>-102.3 dB</strong> まで、<code>resample_poly</code> では <strong>-79.0 dB</strong> まで抑圧されます（下図）。両者の差はカイザー窓FIRの遷移帯域設計マージンの違いによるもので、<code>resample_poly</code> は自動設計ゆえにやや保守的な（=速いがやや甘い）フィルタを選んでいます。</p><p><img src=/posts/20260702_multirate_signal_processing/interpolation_imaging.png alt="マルチレート信号処理における補間のイメージ抑圧検証。上段: ゼロ挿入のみ(L=3)では500Hz/1500Hz成分の複製(イメージ)が8000±500Hz, 8000±1500Hzに元と同じ振幅で出現。中段: upfirdnで補間フィルタを適用するとイメージが-102.3dBまで抑圧される。下段: resample_polyでも同様にイメージが-79.0dBまで抑圧される"></p><h2 id=有理数比リサンプリングlm-変換>有理数比リサンプリング（L/M 変換）</h2><p>サンプリング周波数を有理数比 \(L / M\)
+を参照してください。</p><p>実測では、ゼロ挿入のみの場合 500 Hz 成分の複製（イメージ）が 7500 Hz・8500 Hz に元と同じ振幅（0 dB）で現れます。<code>upfirdn</code> で補間フィルタを通すとこの帯域は <strong>-102.3 dB</strong> まで、<code>resample_poly</code> では <strong>-79.0 dB</strong> まで抑圧されます（下図）。両者の差はカイザー窓FIRの遷移帯域設計マージンの違いによるもので、<code>resample_poly</code> は自動設計ゆえにやや保守的な（=速いがやや甘い）フィルタを選んでいます。</p><p><img src=/posts/20260702_multirate_signal_processing/interpolation_imaging.png alt="マルチレート信号処理における補間のイメージ抑圧検証。上段: ゼロ挿入のみ(L=3)では500Hz/1500Hz成分の複製(イメージ)が8000±500Hz, 8000±1500Hzに元と同じ振幅で出現。中段: upfirdnで補間フィルタを適用するとイメージが-102.3dBまで抑圧される。下段: resample_polyでも同様にイメージが-79.0dBまで抑圧される" width=1350 height=1200 loading=lazy decoding=async></p><h2 id=有理数比リサンプリングlm-変換>有理数比リサンプリング（L/M 変換）</h2><p>サンプリング周波数を有理数比 \(L / M\)
 倍に変換するには、**アップサンプリング（\(\uparrow L\)
 ）→ ローパスフィルタ → ダウンサンプリング（\(\downarrow M\)
 ）**の順に接続します。先に間引くと情報が失われるため、必ずアップサンプリングが先です。</p><p>中央のフィルタは、補間フィルタ（カットオフ \(\pi / L\)
@@ -302,7 +302,7 @@ Hz・\(M=4\)
 </span></span><span class=line><span class=cl>M= 8: naive=170.04 ms, upfirdn=156.26 ms, speedup=1.1x
 </span></span><span class=line><span class=cl>M=16: naive=149.46 ms, upfirdn= 78.21 ms, speedup=1.9x
 </span></span><span class=line><span class=cl>M=32: naive=150.15 ms, upfirdn= 39.25 ms, speedup=3.8x
-</span></span></code></pre></div><p><img src=/posts/20260702_multirate_signal_processing/polyphase_speedup.png alt="多相分解の計算コスト実測（10秒・48kHz・2049タップFIR、3回平均）。M=2とM=4では素朴なnp.convolve+間引きの方が高速（speedup 0.3x, 0.5x）。M=8で拮抗し(1.1x)、M=16で1.9倍、M=32で3.8倍とM=8以降でポリフェーズ実装(upfirdn)の優位性が明確になる"></p><p>これは重要な<strong>実務上の落とし穴</strong>です。<code>np.convolve</code> はCレベルで最適化された直接畳み込みであり、\(M=2, 4\)
+</span></span></code></pre></div><p><img src=/posts/20260702_multirate_signal_processing/polyphase_speedup.png alt="多相分解の計算コスト実測（10秒・48kHz・2049タップFIR、3回平均）。M=2とM=4では素朴なnp.convolve+間引きの方が高速（speedup 0.3x, 0.5x）。M=8で拮抗し(1.1x)、M=16で1.9倍、M=32で3.8倍とM=8以降でポリフェーズ実装(upfirdn)の優位性が明確になる" width=1200 height=750 loading=lazy decoding=async></p><p>これは重要な<strong>実務上の落とし穴</strong>です。<code>np.convolve</code> はCレベルで最適化された直接畳み込みであり、\(M=2, 4\)
 程度の小さな間引き率では、<code>upfirdn</code> 側の「ゼロ挿入相当の配列管理・ポリフェーズへの分解オーバーヘッド」が理論上の演算削減効果を上回ってしまい、<strong>素朴な実装の方が高速</strong>になります。図・実測値が示す通り、多相分解の恩恵が実測時間で明確に現れ始めるのは概ね \(M \geq 8\)
 からです。「ポリフェーズ分解は理論上 \(1/M\)
 」という主張を鵜呑みにせず、実際のユースケース（\(M\)

@@ -266,7 +266,7 @@ r[p-1] & r[p-2] & \cdots & r[0]
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>tight_layout</span><span class=p>()</span>
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>savefig</span><span class=p>(</span><span class=s2>&#34;lpc_order_selection.png&#34;</span><span class=p>,</span> <span class=n>dpi</span><span class=o>=</span><span class=mi>150</span><span class=p>,</span> <span class=n>bbox_inches</span><span class=o>=</span><span class=s2>&#34;tight&#34;</span><span class=p>)</span>
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>show</span><span class=p>()</span>
-</span></span></code></pre></div><p><img src=/posts/20260506_lpc/lpc_order_selection.png alt="Residual power vs. model order for the AR(4) signal and the synthetic vowel"></p><p>左図（AR(4) 信号）では \(p=4\)
+</span></span></code></pre></div><p><img src=/posts/20260506_lpc/lpc_order_selection.png alt="Residual power vs. model order for the AR(4) signal and the synthetic vowel" width=1650 height=675 decoding=async></p><p>左図（AR(4) 信号）では \(p=4\)
 を過ぎるとカーブがほぼ平坦になり、右図（母音合成信号）でも実際に使用する \(p=12\)
 付近で減少がなだらかになっていることが分かります。次数を過剰に大きくしても \(E_p\)
 はわずかしか下がらず、その代償として過学習（声帯ハーモニクスへのフィット）のリスクが増すため、この「頭打ち」の位置を目安に次数を選ぶのが実務的な指針です。</p><h3 id=lpc-スペクトル包絡>LPC スペクトル包絡</h3><p>LPC の代表的な可視化として、推定された全極型フィルタ \(H(z) = 1/A(z)\)
@@ -332,7 +332,7 @@ r[p-1] & r[p-2] & \cdots & r[0]
 </span></span></code></pre></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>推定LPC係数 (p=12): [-1.7831  0.9418  0.4716 -0.2637 -0.4911  0.2977  0.022   0.1982 -0.252
 </span></span><span class=line><span class=cl> -0.1395  0.2205 -0.0617]
 </span></span><span class=line><span class=cl>残差パワー E: 0.4598260612610578
-</span></span></code></pre></div><p><img src=/posts/20260506_lpc/lpc_spectral_envelope.png alt="LPC spectral envelope overlaid on the raw log spectrum of a synthetic vowel, showing formants F1 and F2"></p><p>図から、細かく振動する生スペクトル（青、声帯ハーモニクスによる等間隔のピーク）に対して、LPC スペクトル（赤、\(p=12\)
+</span></span></code></pre></div><p><img src=/posts/20260506_lpc/lpc_spectral_envelope.png alt="LPC spectral envelope overlaid on the raw log spectrum of a synthetic vowel, showing formants F1 and F2" width=1650 height=750 loading=lazy decoding=async></p><p>図から、細かく振動する生スペクトル（青、声帯ハーモニクスによる等間隔のピーク）に対して、LPC スペクトル（赤、\(p=12\)
 ）が 2 つの共鳴ピーク（F1 \(\approx 820\)
 Hz, F2 \(\approx 1198\)
 Hz、次節で数値算出）だけを滑らかになぞっていることが視覚的に確認できます。声帯ハーモニクスによる細かな凹凸は完全に無視され、声道共鳴に対応する低次の包絡構造だけが残ります。</p><h3 id=フォルマント推定>フォルマント推定</h3><p>フォルマントは \(A(z)\)

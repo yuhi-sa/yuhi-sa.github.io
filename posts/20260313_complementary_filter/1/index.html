@@ -143,7 +143,7 @@ July 18, 2026
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>tight_layout</span><span class=p>()</span>
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>savefig</span><span class=p>(</span><span class=s1>&#39;complementary_frequency_response.png&#39;</span><span class=p>,</span> <span class=n>dpi</span><span class=o>=</span><span class=mi>150</span><span class=p>,</span> <span class=n>bbox_inches</span><span class=o>=</span><span class=s1>&#39;tight&#39;</span><span class=p>)</span>
 </span></span><span class=line><span class=cl><span class=n>plt</span><span class=o>.</span><span class=n>show</span><span class=p>()</span>
-</span></span></code></pre></div><p><img src=/posts/20260313_complementary_filter/complementary_frequency_response.png alt="相補フィルタの周波数応答（上：ゲイン特性、下：位相特性）。LPFとHPFのゲインは fc=0.159 Hz で -3 dB に交差し、和（黒破線）は全帯域で 0 dB に保たれる"></p><p>実行結果は \(\tau = 1.0\)
+</span></span></code></pre></div><p><img src=/posts/20260313_complementary_filter/complementary_frequency_response.png alt="相補フィルタの周波数応答（上：ゲイン特性、下：位相特性）。LPFとHPFのゲインは fc=0.159 Hz で -3 dB に交差し、和（黒破線）は全帯域で 0 dB に保たれる" width=1484 height=1179 decoding=async></p><p>実行結果は \(\tau = 1.0\)
 s のとき \(\alpha = 0.9901\)
 、クロスオーバー周波数 \(f_c = 0.159\)
 Hz となり、LPFとHPFのゲインはこの周波数で \(-3\)
@@ -250,7 +250,7 @@ dB に交差し、合計（黒破線）は全帯域で 0 dB（= 1）に保たれ
 </span></span></code></pre></div><p><code>seed=42</code> で実行すると、次の実測値が得られます。</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>RMSE (Gyro only):          9.79 deg
 </span></span><span class=line><span class=cl>RMSE (Accelerometer only): 5.05 deg
 </span></span><span class=line><span class=cl>RMSE (Complementary):      0.53 deg
-</span></span></code></pre></div><p><img src=/posts/20260313_complementary_filter/complementary_filter_comparison.png alt="真の角度、ジャイロのみ、加速度計のみ、相補フィルタ（τ=1.0s）の4段比較。ジャイロのみはバイアスドリフトで時間とともに真値から乖離し、加速度計のみは振動ノイズで大きく変動するが、相補フィルタは真値にほぼ重なる"></p><p>ジャイロのみの推定（RMSE 9.79°）はバイアスドリフトにより時間とともに真値から大きく乖離し、加速度計のみの推定（RMSE 5.05°）は振動ノイズで大きく変動します。相補フィルタ（RMSE 0.53°）はこれら両方の問題を軽減し、単独センサ利用時と比べてジャイロ比で約18分の1、加速度計比で約9.5分の1にRMSEを低減できることが確認できます。図の4段目を見ると、相補フィルタの出力（緑線）は真値（グレー破線）にほぼ完全に重なっており、\(t=15\)
+</span></span></code></pre></div><p><img src=/posts/20260313_complementary_filter/complementary_filter_comparison.png alt="真の角度、ジャイロのみ、加速度計のみ、相補フィルタ（τ=1.0s）の4段比較。ジャイロのみはバイアスドリフトで時間とともに真値から乖離し、加速度計のみは振動ノイズで大きく変動するが、相補フィルタは真値にほぼ重なる" width=1784 height=2081 loading=lazy decoding=async></p><p>ジャイロのみの推定（RMSE 9.79°）はバイアスドリフトにより時間とともに真値から大きく乖離し、加速度計のみの推定（RMSE 5.05°）は振動ノイズで大きく変動します。相補フィルタ（RMSE 0.53°）はこれら両方の問題を軽減し、単独センサ利用時と比べてジャイロ比で約18分の1、加速度計比で約9.5分の1にRMSEを低減できることが確認できます。図の4段目を見ると、相補フィルタの出力（緑線）は真値（グレー破線）にほぼ完全に重なっており、\(t=15\)
 s のステップ変化にも大きなオーバーシュートなく追従しています。</p><h2 id=パラメータ--の影響>パラメータ \(\alpha\)
 の影響</h2><p>\(\alpha\)
 （時定数 \(\tau\)
@@ -323,7 +323,7 @@ s のステップ変化にも大きなオーバーシュートなく追従して
 </span></span></code></pre></div><p><code>seed=42</code> の実行結果は次の通りです。</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>Q=0.000400 deg^2, R=25.000 deg^2, r=Q/R=0.00001600
 </span></span><span class=line><span class=cl>Empirical optimal tau = 0.7221 s (RMSE=0.493 deg)
 </span></span><span class=line><span class=cl>Analytic alpha* = 0.996008, tau* = 2.4950 s
-</span></span></code></pre></div><p><img src=/posts/20260313_complementary_filter/alpha_effect.png alt="上：τ=0.1〜10sでの相補フィルタ出力比較。下：τに対するRMSEカーブ。赤破線が数値探索による最適τ=0.72s、紫の点線が式(12)による解析的τ*=2.50s（バイアス無視）"></p><p>数値探索で見つかった最適時定数は \(\tau \approx 0.72\)
+</span></span></code></pre></div><p><img src=/posts/20260313_complementary_filter/alpha_effect.png alt="上：τ=0.1〜10sでの相補フィルタ出力比較。下：τに対するRMSEカーブ。赤破線が数値探索による最適τ=0.72s、紫の点線が式(12)による解析的τ*=2.50s（バイアス無視）" width=1784 height=1479 loading=lazy decoding=async></p><p>数値探索で見つかった最適時定数は \(\tau \approx 0.72\)
 s（RMSE 0.49°）ですが、式 \((12)\)
 が予測する解析的最適値は \(\tau^* \approx 2.50\)
 s であり、両者は一致しません。これは理論の誤りではなく、<strong>式 \((8)\)

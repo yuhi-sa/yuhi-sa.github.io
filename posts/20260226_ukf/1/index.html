@@ -279,7 +279,7 @@ h(\mathbf{x}) = \begin{bmatrix} \sqrt{p_x^2 + p_y^2} \\ \arctan(p_y / p_x) \end{
 </span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl><span class=nb>print</span><span class=p>(</span><span class=sa>f</span><span class=s2>&#34;EKF Position RMSE: </span><span class=si>{</span><span class=n>ekf_rmse</span><span class=si>:</span><span class=s2>.4f</span><span class=si>}</span><span class=s2>&#34;</span><span class=p>)</span>
 </span></span><span class=line><span class=cl><span class=nb>print</span><span class=p>(</span><span class=sa>f</span><span class=s2>&#34;UKF Position RMSE: </span><span class=si>{</span><span class=n>ukf_rmse</span><span class=si>:</span><span class=s2>.4f</span><span class=si>}</span><span class=s2>&#34;</span><span class=p>)</span>
-</span></span></code></pre></div><h3 id=結果>結果</h3><p>同一の観測データ・同一の初期推定・同一のノイズ共分散でEKFとUKFを実行して位置RMSE（真値とのユークリッド距離の二乗平均平方根）を比較すると、EKF推定のRMSEは<strong>1.7155</strong>、UKF推定のRMSEは<strong>1.5489</strong>となり、<strong>UKFはEKFに対して約9.7%の誤差削減</strong>を達成しました（乱数シード42で再現可能）。</p><p><img src=/posts/20260226_ukf/nonlinear_tracking.png alt=レンジ・ベアリング追跡におけるEKFとUKFの比較></p><p>左図は目標の真の軌跡・観測値（デカルト座標換算）・EKF推定・UKF推定を重ねたものです。右図は各時刻での位置誤差（真値からのユークリッド距離）の推移で、破線はそれぞれのRMSEを示します。軌道序盤（追尾再獲得直後、目標がセンサー近傍を通過する高曲率領域）でUKFの誤差がEKFを下回る場面が多く見られ、シグマポイントによる非線形変換の直接近似が、ヤコビアンによる一次線形化よりも観測関数の曲率を精度良く捉えていることが分かります。一方、目標がセンサーから十分離れて観測関数がほぼ線形とみなせる終盤では、両者の誤差はほぼ一致します。前掲の「EKFとの比較」表が示す「非線形精度：中程度（EKF） vs 高い（UKF）」という差は、非線形性が強い局面でこそ顕在化することが、この数値実験からも裏付けられます。</p><h2 id=実践上の注意点エッジケースとチューニング>実践上の注意点：エッジケースとチューニング</h2><p>前節で導出した重みは、線形変換に対する平均・共分散の厳密な再現と、ガウス事前分布に対する4次モーメント（尖度）の補正を保証します。しかし \(\alpha\)
+</span></span></code></pre></div><h3 id=結果>結果</h3><p>同一の観測データ・同一の初期推定・同一のノイズ共分散でEKFとUKFを実行して位置RMSE（真値とのユークリッド距離の二乗平均平方根）を比較すると、EKF推定のRMSEは<strong>1.7155</strong>、UKF推定のRMSEは<strong>1.5489</strong>となり、<strong>UKFはEKFに対して約9.7%の誤差削減</strong>を達成しました（乱数シード42で再現可能）。</p><p><img src=/posts/20260226_ukf/nonlinear_tracking.png alt=レンジ・ベアリング追跡におけるEKFとUKFの比較 width=1950 height=900 decoding=async></p><p>左図は目標の真の軌跡・観測値（デカルト座標換算）・EKF推定・UKF推定を重ねたものです。右図は各時刻での位置誤差（真値からのユークリッド距離）の推移で、破線はそれぞれのRMSEを示します。軌道序盤（追尾再獲得直後、目標がセンサー近傍を通過する高曲率領域）でUKFの誤差がEKFを下回る場面が多く見られ、シグマポイントによる非線形変換の直接近似が、ヤコビアンによる一次線形化よりも観測関数の曲率を精度良く捉えていることが分かります。一方、目標がセンサーから十分離れて観測関数がほぼ線形とみなせる終盤では、両者の誤差はほぼ一致します。前掲の「EKFとの比較」表が示す「非線形精度：中程度（EKF） vs 高い（UKF）」という差は、非線形性が強い局面でこそ顕在化することが、この数値実験からも裏付けられます。</p><h2 id=実践上の注意点エッジケースとチューニング>実践上の注意点：エッジケースとチューニング</h2><p>前節で導出した重みは、線形変換に対する平均・共分散の厳密な再現と、ガウス事前分布に対する4次モーメント（尖度）の補正を保証します。しかし \(\alpha\)
 を極端な値に設定したり、フィルタを長時間運用したりすると、理論上は無害なはずの負の重みや、共分散の数値的破綻が実際に問題化することがあります。以下、3つの典型的な落とし穴をPythonで実行し、実測した数値とともに示します。</p><h3 id=エッジケース負の重みと破局的な打ち消し>エッジケース①：負の重みと破局的な打ち消し</h3><p>\(\kappa=0\)
 の場合 \(\lambda = (\alpha^2-1)n\)
 なので、典型的な推奨範囲 \(\alpha \in [10^{-4}, 1)\)
@@ -358,7 +358,7 @@ h(\mathbf{x}) = \begin{bmatrix} \sqrt{p_x^2 + p_y^2} \\ \arctan(p_y / p_x) \end{
 が小さくなるだけです（同一設定で倍精度なら \(\alpha \sim 10^{-7}\text{-}10^{-8}\)
 付近から数値のずれが目立ち始め、\(\alpha=10^{-9}\)
 では \(n+\lambda\)
-が完全に0にアンダーフローしゼロ除算エラーになります）。</p><p><img src=/posts/20260226_ukf/ukf_sigma_point_spread.png alt=αによるシグマ点の広がりの変化></p><p>\(\alpha\)
+が完全に0にアンダーフローしゼロ除算エラーになります）。</p><p><img src=/posts/20260226_ukf/ukf_sigma_point_spread.png alt=αによるシグマ点の広がりの変化 width=1909 height=730 loading=lazy decoding=async></p><p>\(\alpha\)
 が小さくなるほどシグマ点は中心点 \(\boldsymbol{\chi}_0\)
 に密集し、外側の点と中心点がほぼ区別できなくなります。このほぼ縮退した配置で、大きさが急増する重み（\(W_0^{(c)} \to -\infty\)
 ）を使って差を取るため、丸め誤差が増幅されるのです。<strong>実務上の指針</strong>：単精度なら \(\alpha \gtrsim 10^{-3}\)
@@ -425,7 +425,7 @@ h(\mathbf{x}) = \begin{bmatrix} \sqrt{p_x^2 + p_y^2} \\ \arctan(p_y / p_x) \end{
 を固定し \(\alpha\)
 を \(0.001\)
 から \(1\)
-までスイープしてUKF位置RMSEを比較しました。</p><table><thead><tr><th>\(\alpha\)</th><th>RMSE</th></tr></thead><tbody><tr><td>0.001</td><td>1.519620</td></tr><tr><td>0.003</td><td>1.519625</td></tr><tr><td>0.01</td><td>1.510643</td></tr><tr><td>0.03</td><td>1.510677</td></tr><tr><td>0.1</td><td>1.511964</td></tr><tr><td>0.3</td><td>1.522286</td></tr><tr><td>0.5</td><td>1.540430</td></tr><tr><td>0.7</td><td>1.560870</td></tr><tr><td>1.0</td><td>1.548938</td></tr></tbody></table><p><img src=/posts/20260226_ukf/ukf_alpha_rmse_sweep.png alt=αスイープによるUKF位置RMSEの変化></p><p>最小RMSEは \(\alpha=0.01\)
+までスイープしてUKF位置RMSEを比較しました。</p><table><thead><tr><th>\(\alpha\)</th><th>RMSE</th></tr></thead><tbody><tr><td>0.001</td><td>1.519620</td></tr><tr><td>0.003</td><td>1.519625</td></tr><tr><td>0.01</td><td>1.510643</td></tr><tr><td>0.03</td><td>1.510677</td></tr><tr><td>0.1</td><td>1.511964</td></tr><tr><td>0.3</td><td>1.522286</td></tr><tr><td>0.5</td><td>1.540430</td></tr><tr><td>0.7</td><td>1.560870</td></tr><tr><td>1.0</td><td>1.548938</td></tr></tbody></table><p><img src=/posts/20260226_ukf/ukf_alpha_rmse_sweep.png alt=αスイープによるUKF位置RMSEの変化 width=1184 height=726 loading=lazy decoding=async></p><p>最小RMSEは \(\alpha=0.01\)
 で <strong>1.510643</strong>、最大は \(\alpha=0.7\)
 で <strong>1.560870</strong> となり、その差はわずか <strong>3.32%</strong> でした。本問題では状態遷移 \(f\)
 が線形で非線形性は観測 \(h\)
