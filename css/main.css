@@ -706,6 +706,16 @@ body {
   min-width: 0;
 }
 
+.book-card__badge {
+  align-self: flex-start;
+  padding: 0 var(--space-2);
+  font-size: var(--text-xs);
+  font-weight: var(--font-semibold);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-sm, 4px);
+}
+
 .book-card__title {
   font-size: var(--text-base);
   font-weight: var(--font-medium);
