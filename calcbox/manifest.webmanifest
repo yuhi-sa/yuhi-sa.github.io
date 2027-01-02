@@ -6,8 +6,8 @@
   "start_url": "/calcbox/",
   "scope": "/calcbox/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#e67e22",
+  "background_color": "#f9fafb",
+  "theme_color": "#f9fafb",
   "icons": [
     {
       "src": "/calcbox/icon.svg",
@@ -15,5 +15,6 @@
       "type": "image/svg+xml",
       "purpose": "any"
     }
-  ]
+  ],
+  "categories": ["productivity", "utilities"]
 }

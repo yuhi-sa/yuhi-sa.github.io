@@ -1,912 +1,1276 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/" />
 <changefreq>weekly</changefreq>
 <priority>1</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/" />
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/json-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/json-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/json-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/json-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/json-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/json-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/base64/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/base64/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/base64/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/base64/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/base64/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/base64/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/url-encode/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/url-encode/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/url-encode/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/url-encode/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/url-encode/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/url-encode/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/regex-tester/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/regex-tester/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/regex-tester/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/regex-tester/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/regex-tester/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/regex-tester/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/diff-checker/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/diff-checker/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/diff-checker/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/diff-checker/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/diff-checker/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/diff-checker/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/markdown-preview/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/markdown-preview/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/markdown-preview/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/markdown-preview/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/markdown-preview/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/markdown-preview/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/json-path/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/json-path/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/json-path/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/json-path/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/json-path/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/json-path/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/hash-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/hash-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/hash-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/hash-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/hash-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/hash-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/password-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/password-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/password-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/password-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/password-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/password-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/color-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/color-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/color-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/color-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/color-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/color-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/timestamp-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/timestamp-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/timestamp-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/timestamp-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/timestamp-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/timestamp-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/uuid-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/uuid-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/uuid-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/uuid-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/uuid-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/uuid-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/jwt-decoder/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/jwt-decoder/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/jwt-decoder/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/jwt-decoder/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/jwt-decoder/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/jwt-decoder/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/html-entity/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/html-entity/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/html-entity/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/html-entity/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/html-entity/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/html-entity/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/cron-parser/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/cron-parser/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/cron-parser/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/cron-parser/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/cron-parser/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/cron-parser/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/ip-calc/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/ip-calc/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/ip-calc/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/ip-calc/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/ip-calc/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/ip-calc/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/gradient/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/gradient/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/gradient/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/gradient/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/gradient/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/gradient/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/chmod/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/chmod/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/chmod/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/chmod/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/chmod/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/chmod/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/csv-json/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/csv-json/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/csv-json/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/csv-json/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/csv-json/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/csv-json/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/sql-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/sql-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/sql-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/sql-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/sql-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/sql-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/byte-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/byte-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/byte-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/byte-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/byte-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/byte-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/http-status/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/http-status/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/http-status/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/http-status/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/http-status/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/http-status/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/lorem/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/lorem/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/lorem/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/lorem/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/lorem/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/lorem/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/qr-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/qr-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/qr-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/qr-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/qr-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/qr-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/base-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/base-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/base-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/base-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/base-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/base-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/yaml-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/yaml-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/yaml-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/yaml-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/yaml-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/yaml-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/text-case/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/text-case/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/text-case/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/text-case/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/text-case/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/text-case/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/url-parser/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/url-parser/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/url-parser/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/url-parser/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/url-parser/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/url-parser/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/json-to-ts/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/json-to-ts/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/json-to-ts/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/json-to-ts/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/json-to-ts/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/json-to-ts/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/string-escape/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/string-escape/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/string-escape/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/string-escape/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/string-escape/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/string-escape/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/css-minifier/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/css-minifier/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/css-minifier/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/css-minifier/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/css-minifier/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/css-minifier/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/html-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/html-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/html-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/html-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/html-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/html-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/ascii-table/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/ascii-table/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/ascii-table/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/ascii-table/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/ascii-table/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/ascii-table/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/crontab-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/crontab-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/crontab-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/crontab-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/crontab-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/crontab-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/jwt-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/jwt-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/jwt-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/jwt-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/jwt-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/jwt-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/meta-tag/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/meta-tag/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/meta-tag/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/meta-tag/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/meta-tag/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/meta-tag/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/gitignore-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/gitignore-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/gitignore-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/gitignore-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/gitignore-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/gitignore-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/markdown-table/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/markdown-table/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/markdown-table/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/markdown-table/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/markdown-table/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/markdown-table/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/placeholder-image/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/placeholder-image/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/placeholder-image/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/placeholder-image/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/placeholder-image/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/placeholder-image/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/regex-builder/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/regex-builder/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/regex-builder/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/regex-builder/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/regex-builder/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/regex-builder/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/svg-viewer/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/svg-viewer/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/svg-viewer/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/svg-viewer/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/svg-viewer/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/svg-viewer/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/color-palette/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/color-palette/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/color-palette/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/color-palette/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/color-palette/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/color-palette/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/robots-txt/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/robots-txt/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/robots-txt/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/robots-txt/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/robots-txt/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/robots-txt/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/nginx-config/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/nginx-config/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/nginx-config/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/nginx-config/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/nginx-config/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/nginx-config/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/docker-compose/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/docker-compose/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/docker-compose/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/docker-compose/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/docker-compose/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/docker-compose/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/favicon-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/favicon-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/favicon-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/favicon-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/favicon-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/favicon-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/unicode-lookup/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/unicode-lookup/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/unicode-lookup/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/unicode-lookup/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/unicode-lookup/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/unicode-lookup/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/hex-encoder/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/hex-encoder/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/hex-encoder/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/hex-encoder/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/hex-encoder/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/hex-encoder/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/rot13/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/rot13/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/rot13/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/rot13/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/rot13/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/rot13/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/morse-code/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/morse-code/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/morse-code/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/morse-code/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/morse-code/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/morse-code/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/toml-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/toml-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/toml-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/toml-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/toml-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/toml-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/number-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/number-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/number-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/number-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/number-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/number-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/css-unit-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/css-unit-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/css-unit-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/css-unit-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/css-unit-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/css-unit-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/xml-json/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/xml-json/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/xml-json/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/xml-json/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/xml-json/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/xml-json/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/markdown-html/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/markdown-html/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/markdown-html/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/markdown-html/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/markdown-html/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/markdown-html/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/js-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/js-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/js-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/js-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/js-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/js-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/xml-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/xml-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/xml-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/xml-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/xml-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/xml-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/slug-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/slug-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/slug-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/slug-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/slug-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/slug-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/data-url/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/data-url/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/data-url/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/data-url/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/data-url/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/data-url/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/box-shadow/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/box-shadow/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/box-shadow/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/box-shadow/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/box-shadow/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/box-shadow/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/border-radius/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/border-radius/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/border-radius/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/border-radius/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/border-radius/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/border-radius/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/flexbox-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/flexbox-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/flexbox-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/flexbox-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/flexbox-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/flexbox-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/grid-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/grid-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/grid-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/grid-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/grid-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/grid-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/text-counter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/text-counter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/text-counter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/text-counter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/text-counter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/text-counter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/json-size/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/json-size/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/json-size/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/json-size/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/json-size/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/json-size/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/date-calculator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/date-calculator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/date-calculator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/date-calculator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/date-calculator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/date-calculator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/aspect-ratio/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/aspect-ratio/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/aspect-ratio/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/aspect-ratio/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/aspect-ratio/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/aspect-ratio/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/color-contrast/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/color-contrast/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/color-contrast/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/color-contrast/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/color-contrast/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/color-contrast/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/emoji-picker/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/emoji-picker/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/emoji-picker/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/emoji-picker/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/emoji-picker/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/emoji-picker/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/json-validator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/json-validator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/json-validator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/json-validator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/json-validator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/json-validator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/semver-tester/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/semver-tester/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/semver-tester/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/semver-tester/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/semver-tester/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/semver-tester/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/html-colors/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/html-colors/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/html-colors/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/html-colors/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/html-colors/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/html-colors/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/mime-types/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/mime-types/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/mime-types/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/mime-types/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/mime-types/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/mime-types/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/keyboard-codes/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/keyboard-codes/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/keyboard-codes/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/keyboard-codes/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/keyboard-codes/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/keyboard-codes/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/css-specificity/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/css-specificity/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/css-specificity/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/css-specificity/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/css-specificity/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/css-specificity/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/email-validator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/email-validator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/email-validator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/email-validator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/email-validator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/email-validator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/htaccess-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/htaccess-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/htaccess-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/htaccess-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/htaccess-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/htaccess-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/editorconfig/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/editorconfig/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/editorconfig/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/editorconfig/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/editorconfig/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/editorconfig/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/tsconfig/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/tsconfig/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/tsconfig/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/tsconfig/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/tsconfig/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/tsconfig/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/nanoid/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/nanoid/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/nanoid/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/nanoid/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/nanoid/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/nanoid/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/punycode/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/punycode/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/punycode/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/punycode/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/punycode/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/punycode/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/sql-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/sql-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/sql-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/sql-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/sql-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/sql-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/eslint-config/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/eslint-config/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/eslint-config/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/eslint-config/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/eslint-config/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/eslint-config/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/text-diff-inline/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/text-diff-inline/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/text-diff-inline/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/text-diff-inline/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/text-diff-inline/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/text-diff-inline/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/json-to-go/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/json-to-go/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/json-to-go/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/json-to-go/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/json-to-go/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/json-to-go/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/json-to-python/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/json-to-python/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/json-to-python/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/json-to-python/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/json-to-python/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/json-to-python/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/base58/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/base58/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/base58/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/base58/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/base58/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/base58/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/json-diff/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/json-diff/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/json-diff/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/json-diff/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/json-diff/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/json-diff/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/moving-average-calculator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/moving-average-calculator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/moving-average-calculator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/moving-average-calculator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/moving-average-calculator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/moving-average-calculator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/tools/frequency-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/frequency-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/frequency-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/devtoolbox/en/tools/frequency-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/devtoolbox/tools/frequency-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/devtoolbox/en/tools/frequency-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>

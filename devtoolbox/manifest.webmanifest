@@ -6,8 +6,8 @@
   "start_url": "/devtoolbox/",
   "scope": "/devtoolbox/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#2563eb",
+  "background_color": "#f9fafb",
+  "theme_color": "#f9fafb",
   "icons": [
     {
       "src": "/devtoolbox/icon.svg",
@@ -15,5 +15,6 @@
       "type": "image/svg+xml",
       "purpose": "any"
     }
-  ]
+  ],
+  "categories": ["productivity", "utilities"]
 }

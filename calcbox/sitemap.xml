@@ -1,892 +1,1248 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/" />
 <changefreq>weekly</changefreq>
 <priority>1</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/" />
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/bmi/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/bmi/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/bmi/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/bmi/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/bmi/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/bmi/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/body-fat/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/body-fat/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/body-fat/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/body-fat/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/body-fat/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/body-fat/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/calorie/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/calorie/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/calorie/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/calorie/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/calorie/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/calorie/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/pet-age/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/pet-age/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/pet-age/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/pet-age/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/pet-age/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/pet-age/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/pregnancy/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/pregnancy/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/pregnancy/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/pregnancy/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/pregnancy/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/pregnancy/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/sleep/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/sleep/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/sleep/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/sleep/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/sleep/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/sleep/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/bmr/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/bmr/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/bmr/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/bmr/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/bmr/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/bmr/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/alcohol/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/alcohol/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/alcohol/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/alcohol/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/alcohol/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/alcohol/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/ideal-weight/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/ideal-weight/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/ideal-weight/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/ideal-weight/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/ideal-weight/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/ideal-weight/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/nutrition/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/nutrition/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/nutrition/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/nutrition/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/nutrition/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/nutrition/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/tax/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/tax/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/tax/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/tax/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/tax/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/tax/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/warikan/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/warikan/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/warikan/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/warikan/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/warikan/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/warikan/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/electricity/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/electricity/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/electricity/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/electricity/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/electricity/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/electricity/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/unit/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/unit/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/unit/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/unit/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/unit/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/unit/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/discount/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/discount/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/discount/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/discount/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/discount/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/discount/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/area/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/area/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/area/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/area/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/area/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/area/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/speed/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/speed/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/speed/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/speed/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/speed/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/speed/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/random/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/random/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/random/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/random/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/random/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/random/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/currency/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/currency/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/currency/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/currency/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/currency/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/currency/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/living-cost/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/living-cost/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/living-cost/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/living-cost/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/living-cost/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/living-cost/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/loan/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/loan/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/loan/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/loan/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/loan/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/loan/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/salary/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/salary/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/salary/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/salary/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/salary/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/salary/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/compound-interest/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/compound-interest/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/compound-interest/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/compound-interest/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/compound-interest/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/compound-interest/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/furusato-tax/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/furusato-tax/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/furusato-tax/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/furusato-tax/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/furusato-tax/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/furusato-tax/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/housing-deduction/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/housing-deduction/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/housing-deduction/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/housing-deduction/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/housing-deduction/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/housing-deduction/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/part-time-pay/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/part-time-pay/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/part-time-pay/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/part-time-pay/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/part-time-pay/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/part-time-pay/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/point-reward/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/point-reward/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/point-reward/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/point-reward/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/point-reward/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/point-reward/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/pension/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/pension/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/pension/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/pension/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/pension/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/pension/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/loan-compare/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/loan-compare/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/loan-compare/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/loan-compare/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/loan-compare/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/loan-compare/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/days/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/days/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/days/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/days/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/days/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/days/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/age/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/age/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/age/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/age/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/age/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/age/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/time/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/time/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/time/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/time/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/time/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/time/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/wareki/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/wareki/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/wareki/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/wareki/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/wareki/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/wareki/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/timezone/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/timezone/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/timezone/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/timezone/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/timezone/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/timezone/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/countdown/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/countdown/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/countdown/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/countdown/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/countdown/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/countdown/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/stopwatch/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/stopwatch/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/stopwatch/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/stopwatch/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/stopwatch/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/stopwatch/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/age-table/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/age-table/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/age-table/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/age-table/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/age-table/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/age-table/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/timestamp/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/timestamp/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/timestamp/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/timestamp/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/timestamp/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/timestamp/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/character-count/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/character-count/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/character-count/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/character-count/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/character-count/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/character-count/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/statistics/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/statistics/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/statistics/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/statistics/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/statistics/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/statistics/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/probability/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/probability/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/probability/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/probability/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/probability/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/probability/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/diff/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/diff/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/diff/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/diff/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/diff/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/diff/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/percentage/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/percentage/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/percentage/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/percentage/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/percentage/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/percentage/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/tip/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/tip/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/tip/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/tip/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/tip/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/tip/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/gpa/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/gpa/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/gpa/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/gpa/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/gpa/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/gpa/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/date-format/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/date-format/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/date-format/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/date-format/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/date-format/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/date-format/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/overtime/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/overtime/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/overtime/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/overtime/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/overtime/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/overtime/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/water-intake/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/water-intake/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/water-intake/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/water-intake/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/water-intake/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/water-intake/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/heart-rate/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/heart-rate/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/heart-rate/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/heart-rate/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/heart-rate/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/heart-rate/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/shoe-size/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/shoe-size/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/shoe-size/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/shoe-size/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/shoe-size/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/shoe-size/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/cooking/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/cooking/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/cooking/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/cooking/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/cooking/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/cooking/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/savings-goal/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/savings-goal/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/savings-goal/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/savings-goal/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/savings-goal/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/savings-goal/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/fuel-cost/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/fuel-cost/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/fuel-cost/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/fuel-cost/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/fuel-cost/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/fuel-cost/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/moving-cost/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/moving-cost/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/moving-cost/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/moving-cost/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/moving-cost/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/moving-cost/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/rent-budget/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/rent-budget/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/rent-budget/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/rent-budget/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/rent-budget/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/rent-budget/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/paper-size/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/paper-size/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/paper-size/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/paper-size/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/paper-size/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/paper-size/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/aspect-ratio/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/aspect-ratio/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/aspect-ratio/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/aspect-ratio/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/aspect-ratio/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/aspect-ratio/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/menstrual-cycle/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/menstrual-cycle/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/menstrual-cycle/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/menstrual-cycle/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/menstrual-cycle/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/menstrual-cycle/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/blood-type/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/blood-type/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/blood-type/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/blood-type/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/blood-type/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/blood-type/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/zodiac/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/zodiac/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/zodiac/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/zodiac/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/zodiac/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/zodiac/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/gift-money/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/gift-money/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/gift-money/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/gift-money/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/gift-money/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/gift-money/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/school-year/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/school-year/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/school-year/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/school-year/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/school-year/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/school-year/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/car-tax/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/car-tax/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/car-tax/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/car-tax/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/car-tax/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/car-tax/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/retirement-pay/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/retirement-pay/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/retirement-pay/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/retirement-pay/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/retirement-pay/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/retirement-pay/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/car-inspection/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/car-inspection/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/car-inspection/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/car-inspection/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/car-inspection/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/car-inspection/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/paint-calc/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/paint-calc/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/paint-calc/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/paint-calc/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/paint-calc/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/paint-calc/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/wbgt/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/wbgt/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/wbgt/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/wbgt/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/wbgt/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/wbgt/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/wind-chill/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/wind-chill/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/wind-chill/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/wind-chill/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/wind-chill/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/wind-chill/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/password/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/password/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/password/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/password/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/password/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/password/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/hash/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/hash/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/hash/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/hash/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/hash/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/hash/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/uuid/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/uuid/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/uuid/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/uuid/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/uuid/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/uuid/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/base-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/base-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/base-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/base-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/base-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/base-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/color-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/color-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/color-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/color-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/color-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/color-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/json-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/json-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/json-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/json-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/json-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/json-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/encode/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/encode/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/encode/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/encode/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/encode/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/encode/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/regex/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/regex/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/regex/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/regex/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/regex/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/regex/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/ip-calc/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/ip-calc/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/ip-calc/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/ip-calc/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/ip-calc/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/ip-calc/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/cron/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/cron/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/cron/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/cron/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/cron/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/cron/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/chmod/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/chmod/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/chmod/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/chmod/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/chmod/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/chmod/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/jwt/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/jwt/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/jwt/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/jwt/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/jwt/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/jwt/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/csv-json/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/csv-json/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/csv-json/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/csv-json/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/csv-json/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/csv-json/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/sql-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/sql-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/sql-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/sql-formatter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/sql-formatter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/sql-formatter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/byte-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/byte-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/byte-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/byte-converter/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/byte-converter/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/byte-converter/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/http-status/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/http-status/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/http-status/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/http-status/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/http-status/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/http-status/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/markdown/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/markdown/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/markdown/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/markdown/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/markdown/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/markdown/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/gradient/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/gradient/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/gradient/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/gradient/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/gradient/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/gradient/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/qr-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/qr-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/qr-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/qr-generator/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/qr-generator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/qr-generator/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/lorem/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/lorem/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/lorem/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://yuhi-sa.github.io/calcbox/en/lorem/</loc>
+<xhtml:link rel="alternate" hreflang="ja" href="https://yuhi-sa.github.io/calcbox/lorem/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://yuhi-sa.github.io/calcbox/en/lorem/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>

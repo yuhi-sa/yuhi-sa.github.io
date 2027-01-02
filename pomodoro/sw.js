@@ -1,7 +1,10 @@
-const CACHE = "pomodoro-v1";
-self.addEventListener("install", (e) => {
+const CACHE = "pomodoro-v2";
+const APP_SHELL = "/pomodoro/";
+
+self.addEventListener("install", () => {
   self.skipWaiting();
 });
+
 self.addEventListener("activate", (e) => {
   e.waitUntil(
     caches
@@ -14,19 +17,32 @@ self.addEventListener("activate", (e) => {
       .then(() => self.clients.claim()),
   );
 });
+
 self.addEventListener("fetch", (e) => {
-  if (
-    e.request.method !== "GET" ||
-    !e.request.url.startsWith(self.location.origin)
-  )
+  const { request } = e;
+  if (request.method !== "GET" || !request.url.startsWith(self.location.origin))
     return;
+
   e.respondWith(
-    fetch(e.request)
+    fetch(request)
       .then((res) => {
-        const copy = res.clone();
-        caches.open(CACHE).then((c) => c.put(e.request, copy));
+        // Only cache successful, non-opaque responses; caching 404s or
+        // error pages would serve them again while offline.
+        if (res.ok && res.type === "basic") {
+          const copy = res.clone();
+          caches.open(CACHE).then((c) => c.put(request, copy));
+        }
         return res;
       })
-      .catch(() => caches.match(e.request)),
+      .catch(async () => {
+        const cached = await caches.match(request);
+        if (cached) return cached;
+        // Offline navigation fallback: serve the app shell.
+        if (request.mode === "navigate") {
+          const shell = await caches.match(APP_SHELL);
+          if (shell) return shell;
+        }
+        return Response.error();
+      }),
   );
 });
