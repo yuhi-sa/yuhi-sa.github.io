@@ -1,4 +1,4 @@
-:HL["/calcbox/_next/static/chunks/0eys53bfqmttb.css","style"]
+:HL["/calcbox/_next/static/chunks/3fosbtok90yc1.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"tool","t":"d","k":"area","s":["en"]},"h":96,"c":"$Q2"}]]
-0:{"b":"lJ8s67WN0yrABa9TQ_kqs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"OQ5CyYj4n8jQpRahLMKaY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

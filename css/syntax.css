@@ -11,9 +11,9 @@
 /* Light Theme (Default) */
 .chroma {
   color: #333;
-  background: #ffffff;
+  background: #faf8f4;
   border: 1px solid var(--border-light);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-lg);
   padding: var(--space-4);
   overflow-x: auto;
   font-family: var(--font-family-mono);
