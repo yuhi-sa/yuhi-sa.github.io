@@ -1,0 +1,19 @@
+{
+  "name": "CalcBox",
+  "short_name": "CalcBox",
+  "description": "暮らしに役立つ無料計算ツール集",
+  "lang": "ja",
+  "start_url": "/calcbox/",
+  "scope": "/calcbox/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#e67e22",
+  "icons": [
+    {
+      "src": "/calcbox/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

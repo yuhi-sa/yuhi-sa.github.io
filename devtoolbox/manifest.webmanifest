@@ -1,0 +1,19 @@
+{
+  "name": "DevToolBox",
+  "short_name": "DevToolBox",
+  "description": "開発者向け無料ツール集",
+  "lang": "ja",
+  "start_url": "/devtoolbox/",
+  "scope": "/devtoolbox/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/devtoolbox/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
